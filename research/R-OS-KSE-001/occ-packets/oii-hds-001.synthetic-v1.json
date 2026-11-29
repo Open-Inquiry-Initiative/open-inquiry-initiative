@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "id": "oii-hds-001.synthetic-v1",
+  "provider": "local-computational-runner",
+  "phase": "ad-hoc",
+  "gate": "OII-HDS-001",
+  "outcome": "reported-partial",
+  "summary": "Synthetic checkpoint executed. Formal qualification remains open.",
+  "provenance": "Checkpoint local-v1. Reproduction commands and scope in README.md; file digests in SHA256SUMS.",
+  "artifacts": [
+    {
+      "name": "hds-summary.json",
+      "sha256": "c869297860a9862c711bab8c9e68cd7a3ea3189a1e1eacd7a39adcadf181507c"
+    }
+  ]
+}
