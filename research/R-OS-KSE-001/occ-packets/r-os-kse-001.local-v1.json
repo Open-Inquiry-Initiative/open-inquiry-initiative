@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "id": "r-os-kse-001.local-v1",
+  "provider": "local-computational-runner",
+  "phase": "ad-hoc",
+  "gate": "R-OS-KSE-001",
+  "outcome": "reported-partial",
+  "summary": "Synthetic checkpoint executed. Formal qualification remains open.",
+  "provenance": "Checkpoint local-v1. Reproduction commands and scope in README.md; file digests in SHA256SUMS.",
+  "artifacts": [
+    {
+      "name": "scale.json",
+      "sha256": "5a48a4f29da83bbf6a9e8d583937df7f895655b550e015374d273b2886f87b53"
+    },
+    {
+      "name": "resilience.txt",
+      "sha256": "06be86872d78927c320637fb18735d80fc2fa323f4ec10504195615548c64aaa"
+    },
+    {
+      "name": "browser.json",
+      "sha256": "10978849c4a491b9f5598ffd48715eeb9bf59b0cef31173ebc83d58f6934bb38"
+    }
+  ]
+}
