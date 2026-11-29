@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "domain": "Synthetic finite arithmetic search",
+  "development_seeds": [11, 12],
+  "held_out_seeds": [4102, 5166, 6073, 7061, 8039, 9074, 10092, 11722],
+  "tasks_per_seed": 32,
+  "oracle_calls_per_task": 8,
+  "target": "Exact modular match with no prior record in frozen history",
+  "evaluation": "Condition-free scoring of candidate transcripts using held-out target labels",
+  "scope": "Deterministic proxies for all arms. No human participants, model endpoint, or live Hydra."
+}
