@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "id": "ksi-cycle002",
+  "provider": "codex",
+  "phase": "ad-hoc",
+  "gate": "G00-G10",
+  "outcome": "reported-partial",
+  "summary": "Cycle 001 and FUS Poisson replays passed. Versioned registry and domain-specific verification controls executed. Specialty baseline, cross-domain transfer, runtime adapters and independent party review remain open.",
+  "provenance": "OII-KSI-001 Cycle 002, based on public initiative commit e5e3e11b7b096b61cf5fd27c230b2c9ba94af2. Worker report pending reviewer disposition.",
+  "artifacts": [
+    {
+      "name": "benchmark.json",
+      "sha256": "3c4efc89ff61cb5e8b02ec97e4db0282c40f8a18dad57ae0204a69236017b31b"
+    },
+    {
+      "name": "fus-replay.json",
+      "sha256": "542cac580f39a2d9d95a4146a5c7812ba029b3e05d2e7499c79be4a7bafcfa19"
+    },
+    {
+      "name": "poisson-solutions.json",
+      "sha256": "2f028ea786428ba24ec1acdfcab2644ec4effa7e12010f023740c237651d1328"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "python": "3.15.2",
+  "platform": "Windows",
+  "elapsed_seconds": 0.1684755999885965,
+  "cycle_001_stencil_errors": [
+    0.03166796754333845,
+    0.007924625748440661,
+    0.0019816338616998053,
+    0.0004954383084019298
+  ],
+  "stencil_max_difference_from_report": 0.0,
+  "shared_wrong_forcing_residual_inf": 4.7482018317168695e-12,
+  "shared_wrong_forcing_solver_difference_inf": 9.2148511043888e-15,
+  "evidence": {
+    "location": "poisson-solutions.json",
+    "sha256": "2f028ea786428ba24ec1acdfcab2644ec4effa7e12010f023740c237651d1328"
+  },
+  "controls": {
+    "clean": {
+      "status": "PASS",
+      "detail": "Poisson case verified",
+      "metrics": {
+        "16_error_inf": 0.003218964440079519,
+        "16_modal_difference_inf": 3.3306690738754696e-16,
+        "16_residual_inf": 6.217248937900877e-14,
+        "32_error_inf": 0.0008035776793697824,
+        "32_modal_difference_inf": 2.7755575615628914e-15,
+        "32_residual_inf": 2.0250467969162855e-13,
+        "64_error_inf": 0.00020082180969582808,
+        "64_modal_difference_inf": 9.2148511043888e-15,
+        "64_residual_inf": 9.450218385609332e-13,
+        "128_error_inf": 5.020091591334541e-05,
+        "128_modal_difference_inf": 8.548717289613705e-15,
+        "128_residual_inf": 7.227995979519619e-12,
+        "32_order": 2.0020872428192216,
+        "64_order": 2.0005215338185587,
+        "128_order": 2.0001303662601315
+      }
+    },
+    "incorrect_solution": {
+      "status": "FAIL",
+      "detail": "Poisson residual, modal reference or analytical error exceeded",
+      "metrics": {
+        "16_error_inf": 0.013218964440079528,
+        "16_modal_difference_inf": 0.010000000000000009,
+        "16_residual_inf": 5.119999999999951
+      }
+    },
+    "correlated_forcing": {
+      "status": "FAIL",
+      "detail": "Poisson residual, modal reference or analytical error exceeded",
+      "metrics": {
+        "16_error_inf": 0.01325115408448041,
+        "16_modal_difference_inf": 0.01003218964440089,
+        "16_residual_inf": 0.09869604401086818
+      }
+    },
+    "corrupted_evidence": {
+      "status": "FAIL",
+      "detail": "Evidence size or digest mismatch",
+      "metrics": {}
+    },
+    "missing_evidence": {
+      "status": "BLOCKED",
+      "detail": "FileNotFoundError",
+      "metrics": {}
+    },
+    "missing_dependency": {
+      "status": "BLOCKED",
+      "detail": "ModuleNotFoundError",
+      "metrics": {}
+    },
+    "interrupted_validator": {
+      "status": "BLOCKED",
+      "detail": "KeyboardInterrupt",
+      "metrics": {}
+    }
+  },
+  "passed": true
+}

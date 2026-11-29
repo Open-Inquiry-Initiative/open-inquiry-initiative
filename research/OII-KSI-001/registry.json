@@ -1,0 +1,144 @@
+{
+  "version": 1,
+  "capabilities": [
+    {
+      "licensing": "Original experiment code and synthetic data. No top-level repository license identified. External sources cited by reference; third-party adoption requires rights review.",
+      "independent_verification": "Awaiting an independent party.",
+      "id": "KSI-MMS-POISSON-1D",
+      "discipline": "Numerical partial differential equations",
+      "mechanism": "Manufactured solution with analytical and discrete modal references",
+      "hypothesis": "The centered Dirichlet discretization converges at second order and an independently specified forcing detects shared solver errors.",
+      "acceptance_criteria": [
+        "Stencil replay differs by less than 1e-9 on the four reported grids.",
+        "Continuum max error is less than h squared and refinement orders lie in [1.98, 2.02].",
+        "Modal disagreement is at most 1e-11 and infinity-norm residual at most 1e-8.",
+        "Injected wrong or corrupted evidence fails and missing evidence, dependency or interrupt blocks."
+      ],
+      "sources": [
+        {
+          "identifier": "CYCLE-001.md",
+          "version": "OII main e5e3e11b7b096b61cf5fd27c230b2c9ba94af2",
+          "provenance": "Reported stencil numbers"
+        },
+        {
+          "identifier": "https://doi.org/10.2172/759450",
+          "version": "SAND2000-1444",
+          "provenance": "Primary method reference inherited from Cycle 001; unavailable at review"
+        },
+        {
+          "identifier": "https://standards.nasa.gov/standard/nasa/nasa-std-7009",
+          "version": "Revision B",
+          "provenance": "Model credibility guidance; applicability and compliance unassessed"
+        }
+      ],
+      "reproduction_status": "Independent implementation reproduced the reported stencil values in this execution.",
+      "computational_requirements": "Python 3.11+ standard library, CPU, 16 to 128 intervals",
+      "integration_constraints": "Authorized local validators; immutable evidence folders; review retained by OCC.",
+      "evidence": [
+        {
+          "location": "occ/artifacts/ksi-cycle002/benchmark.json",
+          "sha256": "3c4efc89ff61cb5e8b02ec97e4db0282c40f8a18dad57ae0204a69236017b31b"
+        },
+        {
+          "location": "occ/artifacts/ksi-cycle002/poisson-solutions.json",
+          "sha256": "2f028ea786428ba24ec1acdfcab2644ec4effa7e12010f023740c237651d1328"
+        }
+      ],
+      "negative_results": [
+        "A 1% common forcing bias passed shared solver agreement and shared residual, and failed the intended equation check."
+      ],
+      "limitations": [
+        "One equation and one mode. Injected exception does not test hard process loss."
+      ],
+      "dependencies": [
+        "R-OS-OCC-001 for handoff",
+        "Hydra and OII Runtime for candidate orchestration"
+      ],
+      "qualification_status": "OII-EPI-001 level 03, computationally evaluated within the stated domain."
+    },
+    {
+      "licensing": "Original experiment code and synthetic data. No top-level repository license identified. External sources cited by reference; third-party adoption requires rights review.",
+      "independent_verification": "Awaiting an independent party.",
+      "id": "KSI-MMS-POISSON-2D",
+      "discipline": "Computational science",
+      "mechanism": "Cross-solver and residual comparison on a manufactured unit-square solution",
+      "hypothesis": "Sparse direct and CG solvers agree for the FUS two-mode fixture and the measured solution errors repeat under version changes.",
+      "acceptance_criteria": [
+        "Each prior max error repeats within 1e-10 absolute.",
+        "CG converges with relative residual at most 1e-10 and agreement better than 1e-9.",
+        "All six continuation 003 control outcomes match."
+      ],
+      "sources": [
+        {
+          "identifier": "../OII-FUS-001/G00-PRELIMINARY.md",
+          "version": "OII main e5e3e11b7b096b61cf5fd27c230b2c9ba94af2",
+          "provenance": "Reported FUS generic Poisson experiment"
+        },
+        {
+          "identifier": "../OII-FUS-001/CONTINUATION-002.md",
+          "version": "OII main e5e3e11b7b096b61cf5fd27c230b2c9ba94af2",
+          "provenance": "Reported FUS generic Poisson experiment"
+        },
+        {
+          "identifier": "../OII-FUS-001/CONTINUATION-003.md",
+          "version": "OII main e5e3e11b7b096b61cf5fd27c230b2c9ba94af2",
+          "provenance": "Reported FUS generic Poisson experiment"
+        }
+      ],
+      "reproduction_status": "Four grids and six outcomes reproduced on a different pinned NumPy and SciPy stack.",
+      "computational_requirements": "CPython 3.11, NumPy 2.2.6, SciPy 1.16.3, CPU, one BLAS thread",
+      "integration_constraints": "Dependencies installed separately. Specialized solver and rights review are separate.",
+      "evidence": [
+        {
+          "location": "occ/artifacts/ksi-cycle002/fus-replay.json",
+          "sha256": "542cac580f39a2d9d95a4146a5c7812ba029b3e05d2e7499c79be4a7bafcfa19"
+        }
+      ],
+      "negative_results": [
+        "Wrong scale, local perturbation, zero solution, NaN and truncation rejected."
+      ],
+      "limitations": [
+        "Shared discretization, synthetic forcing, absent physical validation."
+      ],
+      "dependencies": [
+        "OII-FUS-001",
+        "NumPy",
+        "SciPy"
+      ],
+      "qualification_status": "OII-EPI-001 level 03 for the Poisson cases."
+    },
+    {
+      "licensing": "Original experiment code and synthetic data. No top-level repository license identified. External sources cited by reference; third-party adoption requires rights review.",
+      "independent_verification": "Awaiting an independent party.",
+      "id": "KSI-MMS-THERMAL-TRANSFER",
+      "discipline": "Computational heat transfer",
+      "mechanism": "Transient manufactured solution with spatial and temporal refinement isolated",
+      "hypothesis": "Independent spatial and temporal reference checks can distinguish a wrong diffusivity from time discretization error.",
+      "acceptance_criteria": [
+        "On the unit interval with homogeneous Dirichlet boundaries and initial sin(pi x), recover exp(-alpha pi² t) sin(pi x).",
+        "Recover second-order spatial convergence with temporal error bounded below 10% of finest-grid spatial error.",
+        "Reject a 1% diffusivity bias using fixed alpha and an exact transient reference at t=0.1."
+      ],
+      "sources": [
+        {
+          "identifier": "https://doi.org/10.2172/759450",
+          "version": "SAND2000-1444",
+          "provenance": "Method provenance, not a claimed benchmark match"
+        }
+      ],
+      "reproduction_status": "Proposed.",
+      "computational_requirements": "CPU, dependency selection pending",
+      "integration_constraints": "Independent diffusivity pin and separate time and space studies required.",
+      "evidence": [],
+      "negative_results": [],
+      "limitations": [
+        "Proposed acceptance criteria have no execution evidence."
+      ],
+      "dependencies": [
+        "OII-FUS-001 thermal systems",
+        "OII-RAMI-001"
+      ],
+      "qualification_status": "Conceptual transfer candidate."
+    }
+  ]
+}
