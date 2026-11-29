@@ -1,0 +1,10 @@
+test_atomic_retry_and_reconstruction (test_ledger.Resilience.test_atomic_retry_and_reconstruction) ... ok
+test_corrupted_record_and_truncation (test_ledger.Resilience.test_corrupted_record_and_truncation) ... ok
+test_fabricated_provenance_and_associations (test_ledger.Resilience.test_fabricated_provenance_and_associations) ... ok
+test_interrupted_write (test_ledger.Resilience.test_interrupted_write) ... ok
+test_private_and_consent (test_ledger.Resilience.test_private_and_consent) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.164s
+
+OK
