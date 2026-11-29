@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "id": "ksi-cycle003",
+  "provider": "codex",
+  "phase": "ad-hoc",
+  "gate": "G07",
+  "outcome": "reported-partial",
+  "summary": "Transient heat transfer met the spatial and temporal convergence targets. A 1% wrong diffusivity failed the reference check. Portfolio RAMI comparison and external replication remain pending.",
+  "provenance": "OII-KSI-001 Cycle 003, synthetic transient heat-equation benchmark. Worker report pending reviewer disposition.",
+  "artifacts": [
+    {
+      "name": "thermal-biased.json",
+      "sha256": "f3d78f5656c61b63c700db03cd619015bf9a6317e2207a14f0203827b2abb457"
+    },
+    {
+      "name": "thermal-results.json",
+      "sha256": "8147bda9d8c4b5fab42ffa0e5006ce7395eef8222da38f72112c365e12723fbd"
+    },
+    {
+      "name": "thermal-solutions.json",
+      "sha256": "834fe7dc2016ebff81615e4323344700c98b88e053d36cf13592a436d08b45c6"
+    }
+  ]
+}

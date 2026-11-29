@@ -116,7 +116,7 @@
       "hypothesis": "Independent spatial and temporal reference checks can distinguish a wrong diffusivity from time discretization error.",
       "acceptance_criteria": [
         "On the unit interval with homogeneous Dirichlet boundaries and initial sin(pi x), recover exp(-alpha pi² t) sin(pi x).",
-        "Recover second-order spatial convergence with temporal error bounded below 10% of finest-grid spatial error.",
+        "Recover second-order spatial convergence with temporal error below 10% of spatial error on each grid.",
         "Reject a 1% diffusivity bias using fixed alpha and an exact transient reference at t=0.1."
       ],
       "sources": [
@@ -126,19 +126,34 @@
           "provenance": "Method provenance, not a claimed benchmark match"
         }
       ],
-      "reproduction_status": "Proposed.",
-      "computational_requirements": "CPU, dependency selection pending",
-      "integration_constraints": "Independent diffusivity pin and separate time and space studies required.",
-      "evidence": [],
-      "negative_results": [],
+      "reproduction_status": "Original transient benchmark executed in Cycle 003.",
+      "computational_requirements": "Python 3.11+ standard library, CPU, up to 64 intervals and 16384 time steps",
+      "integration_constraints": "Keep diffusivity pinned independently of solver evidence and track temporal and spatial errors separately.",
+      "evidence": [
+        {
+          "location": "occ/artifacts/ksi-cycle003/thermal-biased.json",
+          "sha256": "f3d78f5656c61b63c700db03cd619015bf9a6317e2207a14f0203827b2abb457"
+        },
+        {
+          "location": "occ/artifacts/ksi-cycle003/thermal-results.json",
+          "sha256": "8147bda9d8c4b5fab42ffa0e5006ce7395eef8222da38f72112c365e12723fbd"
+        },
+        {
+          "location": "occ/artifacts/ksi-cycle003/thermal-solutions.json",
+          "sha256": "834fe7dc2016ebff81615e4323344700c98b88e053d36cf13592a436d08b45c6"
+        }
+      ],
+      "negative_results": [
+        "A 1% diffusivity bias failed the pinned discrete mode and temporal error checks."
+      ],
       "limitations": [
-        "Proposed acceptance criteria have no execution evidence."
+        "One initial mode, constant diffusivity and homogeneous boundary conditions. No physical validation or measured comparative RAMI performance."
       ],
       "dependencies": [
         "OII-FUS-001 thermal systems",
         "OII-RAMI-001"
       ],
-      "qualification_status": "Conceptual transfer candidate."
+      "qualification_status": "OII-EPI-001 level 03 for the stated synthetic transient case."
     }
   ]
 }

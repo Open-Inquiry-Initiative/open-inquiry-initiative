@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "alpha": 0.2,
+  "time": 0.1,
+  "cases": {
+    "thermal-solutions": {
+      "reference": {
+        "location": "thermal-solutions.json",
+        "sha256": "834fe7dc2016ebff81615e4323344700c98b88e053d36cf13592a436d08b45c6"
+      },
+      "status": "PASS",
+      "detail": "Transient heat fixture verified",
+      "metrics": {
+        "16/512_modal_difference": 1.8762769116165146e-14,
+        "16/512_time_error": 3.106131940633361e-05,
+        "16/512_space_error": 0.0005200695560823032,
+        "16/512_continuum_error": 0.0004890082366759696,
+        "32/2048_modal_difference": 4.7406523151494184e-14,
+        "32/2048_time_error": 7.797765947725743e-06,
+        "32/2048_space_error": 0.00013011185809019832,
+        "32/2048_continuum_error": 0.00012231409214247257,
+        "64/8192_modal_difference": 3.643751966819764e-13,
+        "64/8192_time_error": 1.951472817229849e-06,
+        "64/8192_space_error": 3.253386962509541e-05,
+        "64/8192_continuum_error": 3.0582396807865564e-05,
+        "64/16384_modal_difference": 3.8125058665627876e-13,
+        "64/16384_time_error": 9.757291561385273e-07,
+        "64/16384_space_error": 3.253386962509541e-05,
+        "64/16384_continuum_error": 3.1558140468956886e-05,
+        "minimum_space_order": 1.9989521357881348,
+        "maximum_space_order": 1.9997381179828753,
+        "time_refinement_ratio": 2.000014865757268
+      }
+    },
+    "thermal-biased": {
+      "reference": {
+        "location": "thermal-biased.json",
+        "sha256": "f3d78f5656c61b63c700db03cd619015bf9a6317e2207a14f0203827b2abb457"
+      },
+      "status": "FAIL",
+      "detail": "Discrete mode or temporal budget exceeded",
+      "metrics": {
+        "16/512_modal_difference": 0.001615127333343569,
+        "16/512_time_error": 0.0016461886527686653,
+        "16/512_space_error": 0.0005200695560823032,
+        "16/512_continuum_error": 0.0011261190966863621
+      }
+    }
+  },
+  "passed": true
+}
