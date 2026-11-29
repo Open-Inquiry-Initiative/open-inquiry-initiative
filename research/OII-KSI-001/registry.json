@@ -154,6 +154,62 @@
         "OII-RAMI-001"
       ],
       "qualification_status": "OII-EPI-001 level 03 for the stated synthetic transient case."
+    },
+    {
+      "id": "KSI-TAYLOR-GREEN-2D",
+      "discipline": "Computational fluid dynamics",
+      "mechanism": "Published decaying two-dimensional Taylor–Green vortex in its invariant Fourier mode",
+      "hypothesis": "A second-order periodic Laplacian and midpoint step reproduce the decay fixed by the incompressible momentum equation.",
+      "reproduction_status": "Published analytical case reproduced with an original invariant-mode implementation.",
+      "computational_requirements": "Python 3.11+ CPU, six grids and 8000 midpoint steps",
+      "licensing": "Stanford report cited by reference. No redistribution of source text, code, graphics or data. Original implementation of published mathematical inputs.",
+      "integration_constraints": "Local allowlisted worker adapter. Hosting and independent party review require separate evidence.",
+      "qualification_status": "OII-EPI-001 level 03 for invariant-mode decay.",
+      "independent_verification": "Independent-party review pending.",
+      "acceptance_criteria": [
+        "Per-grid semidiscrete amplitude error at most 5e-10.",
+        "Spatial convergence order in [1.96, 2.02].",
+        "Wrong viscosity rejected against the independently pinned intended problem."
+      ],
+      "negative_results": [
+        "Shared 2% viscosity bias fails intended-problem verification."
+      ],
+      "limitations": [
+        "Invariant Fourier mode only. No full Navier–Stokes solver, empirical validation or reproduction of the published solver curves."
+      ],
+      "dependencies": [
+        "HYDRA-002 local controller adapter",
+        "OII Runtime AMP local adapter"
+      ],
+      "sources": [
+        {
+          "identifier": "https://web.stanford.edu/group/tfsa/TF_reports/TF-134_Schmitt.pdf",
+          "version": "Stanford TF-134 §4.2, pp. 74–75",
+          "provenance": "Published analytical decay, parameters and grid sweep."
+        }
+      ],
+      "evidence": [
+        {
+          "location": "occ/artifacts/ksi-cycle004/biased.json",
+          "sha256": "539a597be298894028c12c6b349a0934f108fcd1875a9a22e86e0dfd561dc4ea"
+        },
+        {
+          "location": "occ/artifacts/ksi-cycle004/science.json",
+          "sha256": "f8210aa090a628505415529ef0a6332e51a61c48c3ebb69281f2d82e4b0c3238"
+        },
+        {
+          "location": "occ/artifacts/ksi-cycle004/vortex.json",
+          "sha256": "fd4a05620651876a928358ed71cb8268e739850d5d646436945b74fb90b4f201"
+        },
+        {
+          "location": "occ/artifacts/ksi-cycle005/trials.json",
+          "sha256": "1fa9322c2115de5485ab0266f00ce36134a54f79246a540c979a1e2fc275fa8a"
+        },
+        {
+          "location": "occ/artifacts/ksi-cycle006/public-observatory.json",
+          "sha256": "5b7ec8e042e0a773a57aaaf17187c7c28939f6349905c284de3bc8805d8e61aa"
+        }
+      ]
     }
   ]
 }

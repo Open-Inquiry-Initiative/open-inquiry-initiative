@@ -1,0 +1,39 @@
+{
+  "clean": {
+    "status": "PASS",
+    "detail": "Intended Taylor\u2013Green decay verified",
+    "metrics": {
+      "8_amplitude": 0.9094055630335031,
+      "8_continuum_error": 0.004568144997543544,
+      "8_semidiscrete_error": 2.025379863823673e-12,
+      "16_amplitude": 0.9059950078314402,
+      "16_continuum_error": 0.0011575897954806402,
+      "16_semidiscrete_error": 2.2687407508215074e-12,
+      "32_amplitude": 0.9051277940086389,
+      "32_continuum_error": 0.00029037597267933535,
+      "32_semidiscrete_error": 2.3342439092743916e-12,
+      "64_amplitude": 0.9049100732885984,
+      "64_continuum_error": 7.265525263888684e-05,
+      "64_semidiscrete_error": 2.3482327193846686e-12,
+      "128_amplitude": 0.9048555856810566,
+      "128_continuum_error": 1.8167645097100227e-05,
+      "128_semidiscrete_error": 2.354783035229957e-12,
+      "256_amplitude": 0.9048419601884102,
+      "256_continuum_error": 4.542152450714987e-06,
+      "256_semidiscrete_error": 2.3464563625452683e-12,
+      "min_spatial_order": 1.980484334801351,
+      "max_spatial_order": 1.9999233946250308,
+      "exact_amplitude": 0.9048374180359595
+    }
+  },
+  "biased": {
+    "status": "FAIL",
+    "detail": "Decay inconsistent with the intended viscosity and grid",
+    "metrics": {
+      "8_amplitude": 0.9076799842462785,
+      "8_continuum_error": 0.0028425662103189753,
+      "8_semidiscrete_error": 0.0017255787851991888
+    }
+  },
+  "shared_assumption_semidiscrete_error": 2.4911184226539262e-12
+}

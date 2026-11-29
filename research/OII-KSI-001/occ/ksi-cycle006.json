@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "id": "ksi-cycle006",
+  "provider": "codex",
+  "phase": "ad-hoc",
+  "gate": "G08-G10",
+  "outcome": "reported-partial",
+  "summary": "Public Observatory answered on HTTPS. Its public prototype did not establish deployed OCC intake or independent-party reproduction.",
+  "provenance": "OII-KSI-001 Cycle 006; inherited public base 529c04f7cafc4984aeb5f7d085496f1e6676c171. Worker evidence pending reviewer disposition.",
+  "artifacts": [
+    {
+      "name": "public-observatory.json",
+      "sha256": "5b7ec8e042e0a773a57aaaf17187c7c28939f6349905c284de3bc8805d8e61aa"
+    }
+  ]
+}

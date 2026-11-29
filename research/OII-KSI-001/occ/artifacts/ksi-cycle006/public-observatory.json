@@ -1,0 +1,10 @@
+{
+  "url": "https://talos-labs-documents.github.io/observatory/",
+  "http_status": 200,
+  "bytes": 11090,
+  "sha256": "268a773072737e991e3fdc43cd6896bde6e564ef28e9a27e614e3a2b045f4871",
+  "operations_anchor": true,
+  "disconnected_worker_telemetry_statement": true,
+  "ksi_entry_in_response": false,
+  "deployed_occ_intake": "BLOCKED: no authorized deployed endpoint or test identity identified"
+}

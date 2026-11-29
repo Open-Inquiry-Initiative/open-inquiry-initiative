@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "id": "ksi-cycle005",
+  "provider": "codex",
+  "phase": "ad-hoc",
+  "gate": "G05-G09",
+  "outcome": "reported-partial",
+  "summary": "Local Hydra and AMP comparisons and process-loss controls executed. Production and independent review remain pending.",
+  "provenance": "OII-KSI-001 Cycle 005; inherited public base 529c04f7cafc4984aeb5f7d085496f1e6676c171. Worker evidence pending reviewer disposition.",
+  "artifacts": [
+    {
+      "name": "trials.json",
+      "sha256": "1fa9322c2115de5485ab0266f00ce36134a54f79246a540c979a1e2fc275fa8a"
+    }
+  ]
+}

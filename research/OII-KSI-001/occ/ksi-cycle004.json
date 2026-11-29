@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "id": "ksi-cycle004",
+  "provider": "codex",
+  "phase": "ad-hoc",
+  "gate": "G04",
+  "outcome": "reported-complete",
+  "summary": "Published Taylor–Green invariant-mode decay reproduced against analytical and semidiscrete references.",
+  "provenance": "OII-KSI-001 Cycle 004; inherited public base 529c04f7cafc4984aeb5f7d085496f1e6676c171. Worker evidence pending reviewer disposition.",
+  "artifacts": [
+    {
+      "name": "biased.json",
+      "sha256": "539a597be298894028c12c6b349a0934f108fcd1875a9a22e86e0dfd561dc4ea"
+    },
+    {
+      "name": "science.json",
+      "sha256": "f8210aa090a628505415529ef0a6332e51a61c48c3ebb69281f2d82e4b0c3238"
+    },
+    {
+      "name": "vortex.json",
+      "sha256": "fd4a05620651876a928358ed71cb8268e739850d5d646436945b74fb90b4f201"
+    }
+  ]
+}

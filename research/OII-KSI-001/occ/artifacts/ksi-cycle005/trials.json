@@ -1,0 +1,1173 @@
+{
+  "version": 1,
+  "python": "3.15.2",
+  "platform": "Windows",
+  "host_trials": [
+    {
+      "lane": "direct-cli",
+      "case": "clean",
+      "verdict": "PASS",
+      "seconds": 0.1873730999941472,
+      "hydra_record": {}
+    },
+    {
+      "lane": "direct-cli",
+      "case": "shared",
+      "verdict": "FAIL",
+      "seconds": 0.1705863999959547,
+      "hydra_record": {}
+    },
+    {
+      "lane": "direct-cli",
+      "case": "corrupt",
+      "verdict": "FAIL",
+      "seconds": 0.17911969998385757,
+      "hydra_record": {}
+    },
+    {
+      "lane": "direct-cli",
+      "case": "missing",
+      "verdict": "BLOCKED",
+      "seconds": 0.1675913000071887,
+      "hydra_record": {}
+    },
+    {
+      "lane": "hydra",
+      "case": "clean",
+      "verdict": "PASS",
+      "seconds": 0.2749316999979783,
+      "hydra_record": {
+        "outcome": "verified",
+        "verdict": "PASS",
+        "attempts": 1,
+        "duration_ms": 172.40750000000003
+      }
+    },
+    {
+      "lane": "hydra",
+      "case": "shared",
+      "verdict": "FAIL",
+      "seconds": 0.27255890000378713,
+      "hydra_record": {
+        "outcome": "rejected",
+        "verdict": "FAIL",
+        "attempts": 1,
+        "duration_ms": 174.0824
+      }
+    },
+    {
+      "lane": "hydra",
+      "case": "corrupt",
+      "verdict": "FAIL",
+      "seconds": 0.2914503999927547,
+      "hydra_record": {
+        "outcome": "rejected",
+        "verdict": "FAIL",
+        "attempts": 1,
+        "duration_ms": 193.7113
+      }
+    },
+    {
+      "lane": "hydra",
+      "case": "missing",
+      "verdict": "BLOCKED",
+      "seconds": 0.2734524999978021,
+      "hydra_record": {
+        "outcome": "rejected",
+        "verdict": "BLOCKED",
+        "attempts": 1,
+        "duration_ms": 173.22
+      }
+    },
+    {
+      "lane": "direct-cli",
+      "case": "clean",
+      "verdict": "PASS",
+      "seconds": 0.16614640000625513,
+      "hydra_record": {}
+    },
+    {
+      "lane": "direct-cli",
+      "case": "shared",
+      "verdict": "FAIL",
+      "seconds": 0.16466090001631528,
+      "hydra_record": {}
+    },
+    {
+      "lane": "direct-cli",
+      "case": "corrupt",
+      "verdict": "FAIL",
+      "seconds": 0.16571239999029785,
+      "hydra_record": {}
+    },
+    {
+      "lane": "direct-cli",
+      "case": "missing",
+      "verdict": "BLOCKED",
+      "seconds": 0.16655339999124408,
+      "hydra_record": {}
+    },
+    {
+      "lane": "hydra",
+      "case": "clean",
+      "verdict": "PASS",
+      "seconds": 0.2681565000093542,
+      "hydra_record": {
+        "outcome": "verified",
+        "verdict": "PASS",
+        "attempts": 1,
+        "duration_ms": 173.1553
+      }
+    },
+    {
+      "lane": "hydra",
+      "case": "shared",
+      "verdict": "FAIL",
+      "seconds": 0.27090589998988435,
+      "hydra_record": {
+        "outcome": "rejected",
+        "verdict": "FAIL",
+        "attempts": 1,
+        "duration_ms": 172.0705
+      }
+    },
+    {
+      "lane": "hydra",
+      "case": "corrupt",
+      "verdict": "FAIL",
+      "seconds": 0.2730915999854915,
+      "hydra_record": {
+        "outcome": "rejected",
+        "verdict": "FAIL",
+        "attempts": 1,
+        "duration_ms": 174.4966
+      }
+    },
+    {
+      "lane": "hydra",
+      "case": "missing",
+      "verdict": "BLOCKED",
+      "seconds": 0.27627429997664876,
+      "hydra_record": {
+        "outcome": "rejected",
+        "verdict": "BLOCKED",
+        "attempts": 1,
+        "duration_ms": 177.8236
+      }
+    },
+    {
+      "lane": "direct-cli",
+      "case": "clean",
+      "verdict": "PASS",
+      "seconds": 0.16434689998277463,
+      "hydra_record": {}
+    },
+    {
+      "lane": "direct-cli",
+      "case": "shared",
+      "verdict": "FAIL",
+      "seconds": 0.1637611000041943,
+      "hydra_record": {}
+    },
+    {
+      "lane": "direct-cli",
+      "case": "corrupt",
+      "verdict": "FAIL",
+      "seconds": 0.16704359999857843,
+      "hydra_record": {}
+    },
+    {
+      "lane": "direct-cli",
+      "case": "missing",
+      "verdict": "BLOCKED",
+      "seconds": 0.16366500000003725,
+      "hydra_record": {}
+    },
+    {
+      "lane": "hydra",
+      "case": "clean",
+      "verdict": "PASS",
+      "seconds": 0.2736535999865737,
+      "hydra_record": {
+        "outcome": "verified",
+        "verdict": "PASS",
+        "attempts": 1,
+        "duration_ms": 175.87769999999998
+      }
+    },
+    {
+      "lane": "hydra",
+      "case": "shared",
+      "verdict": "FAIL",
+      "seconds": 0.2666935999877751,
+      "hydra_record": {
+        "outcome": "rejected",
+        "verdict": "FAIL",
+        "attempts": 1,
+        "duration_ms": 170.7315
+      }
+    },
+    {
+      "lane": "hydra",
+      "case": "corrupt",
+      "verdict": "FAIL",
+      "seconds": 0.27123980000033043,
+      "hydra_record": {
+        "outcome": "rejected",
+        "verdict": "FAIL",
+        "attempts": 1,
+        "duration_ms": 173.0658
+      }
+    },
+    {
+      "lane": "hydra",
+      "case": "missing",
+      "verdict": "BLOCKED",
+      "seconds": 0.2704587999905925,
+      "hydra_record": {
+        "outcome": "rejected",
+        "verdict": "BLOCKED",
+        "attempts": 1,
+        "duration_ms": 172.6433
+      }
+    },
+    {
+      "lane": "direct-cli",
+      "case": "clean",
+      "verdict": "PASS",
+      "seconds": 0.16508589999284595,
+      "hydra_record": {}
+    },
+    {
+      "lane": "direct-cli",
+      "case": "shared",
+      "verdict": "FAIL",
+      "seconds": 0.16665009999996983,
+      "hydra_record": {}
+    },
+    {
+      "lane": "direct-cli",
+      "case": "corrupt",
+      "verdict": "FAIL",
+      "seconds": 0.16541079999296926,
+      "hydra_record": {}
+    },
+    {
+      "lane": "direct-cli",
+      "case": "missing",
+      "verdict": "BLOCKED",
+      "seconds": 0.1633975000004284,
+      "hydra_record": {}
+    },
+    {
+      "lane": "hydra",
+      "case": "clean",
+      "verdict": "PASS",
+      "seconds": 0.2707131000061054,
+      "hydra_record": {
+        "outcome": "verified",
+        "verdict": "PASS",
+        "attempts": 1,
+        "duration_ms": 172.2391
+      }
+    },
+    {
+      "lane": "hydra",
+      "case": "shared",
+      "verdict": "FAIL",
+      "seconds": 0.27417119999881834,
+      "hydra_record": {
+        "outcome": "rejected",
+        "verdict": "FAIL",
+        "attempts": 1,
+        "duration_ms": 175.98160000000001
+      }
+    },
+    {
+      "lane": "hydra",
+      "case": "corrupt",
+      "verdict": "FAIL",
+      "seconds": 0.2673048000142444,
+      "hydra_record": {
+        "outcome": "rejected",
+        "verdict": "FAIL",
+        "attempts": 1,
+        "duration_ms": 172.139
+      }
+    },
+    {
+      "lane": "hydra",
+      "case": "missing",
+      "verdict": "BLOCKED",
+      "seconds": 0.2714196000015363,
+      "hydra_record": {
+        "outcome": "rejected",
+        "verdict": "BLOCKED",
+        "attempts": 1,
+        "duration_ms": 173.8322
+      }
+    },
+    {
+      "lane": "direct-cli",
+      "case": "clean",
+      "verdict": "PASS",
+      "seconds": 0.16402569998172112,
+      "hydra_record": {}
+    },
+    {
+      "lane": "direct-cli",
+      "case": "shared",
+      "verdict": "FAIL",
+      "seconds": 0.16274840000551194,
+      "hydra_record": {}
+    },
+    {
+      "lane": "direct-cli",
+      "case": "corrupt",
+      "verdict": "FAIL",
+      "seconds": 0.1706654999870807,
+      "hydra_record": {}
+    },
+    {
+      "lane": "direct-cli",
+      "case": "missing",
+      "verdict": "BLOCKED",
+      "seconds": 0.16054570002597757,
+      "hydra_record": {}
+    },
+    {
+      "lane": "hydra",
+      "case": "clean",
+      "verdict": "PASS",
+      "seconds": 0.2695196999993641,
+      "hydra_record": {
+        "outcome": "verified",
+        "verdict": "PASS",
+        "attempts": 1,
+        "duration_ms": 173.1606
+      }
+    },
+    {
+      "lane": "hydra",
+      "case": "shared",
+      "verdict": "FAIL",
+      "seconds": 0.27173219999531284,
+      "hydra_record": {
+        "outcome": "rejected",
+        "verdict": "FAIL",
+        "attempts": 1,
+        "duration_ms": 175.2185
+      }
+    },
+    {
+      "lane": "hydra",
+      "case": "corrupt",
+      "verdict": "FAIL",
+      "seconds": 0.2686704999941867,
+      "hydra_record": {
+        "outcome": "rejected",
+        "verdict": "FAIL",
+        "attempts": 1,
+        "duration_ms": 170.7155
+      }
+    },
+    {
+      "lane": "hydra",
+      "case": "missing",
+      "verdict": "BLOCKED",
+      "seconds": 0.2686094999953639,
+      "hydra_record": {
+        "outcome": "rejected",
+        "verdict": "BLOCKED",
+        "attempts": 1,
+        "duration_ms": 170.8779
+      }
+    }
+  ],
+  "matched_workflows": [
+    {
+      "lane": "direct",
+      "fault": "clean",
+      "seconds": 0.21132499998202547,
+      "records": [
+        {
+          "action": "build",
+          "output": {
+            "location": "vortex.json",
+            "sha256": "fd4a05620651876a928358ed71cb8268e739850d5d646436945b74fb90b4f201"
+          },
+          "signal": "open"
+        },
+        {
+          "action": "test",
+          "detail": "Intended Taylor\u2013Green decay verified",
+          "signal": "pass",
+          "verdict": "PASS"
+        }
+      ]
+    },
+    {
+      "lane": "amp",
+      "fault": "clean",
+      "seconds": 0.1998203000111971,
+      "records": [
+        {
+          "action": "build",
+          "output": {
+            "location": "vortex.json",
+            "sha256": "fd4a05620651876a928358ed71cb8268e739850d5d646436945b74fb90b4f201"
+          },
+          "signal": "open"
+        },
+        {
+          "action": "test",
+          "detail": "Intended Taylor\u2013Green decay verified",
+          "signal": "pass",
+          "verdict": "PASS"
+        }
+      ]
+    },
+    {
+      "lane": "direct",
+      "fault": "shared",
+      "seconds": 0.20838150000781752,
+      "records": [
+        {
+          "action": "build",
+          "output": {
+            "location": "vortex.json",
+            "sha256": "539a597be298894028c12c6b349a0934f108fcd1875a9a22e86e0dfd561dc4ea"
+          },
+          "signal": "open"
+        },
+        {
+          "action": "test",
+          "detail": "Decay inconsistent with the intended viscosity and grid",
+          "signal": "failed",
+          "verdict": "FAIL"
+        }
+      ]
+    },
+    {
+      "lane": "amp",
+      "fault": "shared",
+      "seconds": 0.20398230000864714,
+      "records": [
+        {
+          "action": "build",
+          "output": {
+            "location": "vortex.json",
+            "sha256": "539a597be298894028c12c6b349a0934f108fcd1875a9a22e86e0dfd561dc4ea"
+          },
+          "signal": "open"
+        },
+        {
+          "action": "test",
+          "detail": "Decay inconsistent with the intended viscosity and grid",
+          "signal": "failed",
+          "verdict": "FAIL"
+        }
+      ]
+    },
+    {
+      "lane": "direct",
+      "fault": "corrupt",
+      "seconds": 0.2183321999909822,
+      "records": [
+        {
+          "action": "build",
+          "output": {
+            "location": "vortex.json",
+            "sha256": "fd4a05620651876a928358ed71cb8268e739850d5d646436945b74fb90b4f201"
+          },
+          "signal": "open"
+        },
+        {
+          "action": "test",
+          "detail": "Evidence size or digest mismatch",
+          "signal": "failed",
+          "verdict": "FAIL"
+        }
+      ]
+    },
+    {
+      "lane": "amp",
+      "fault": "corrupt",
+      "seconds": 0.2129377000092063,
+      "records": [
+        {
+          "action": "build",
+          "output": {
+            "location": "vortex.json",
+            "sha256": "fd4a05620651876a928358ed71cb8268e739850d5d646436945b74fb90b4f201"
+          },
+          "signal": "open"
+        },
+        {
+          "action": "test",
+          "detail": "Evidence size or digest mismatch",
+          "signal": "failed",
+          "verdict": "FAIL"
+        }
+      ]
+    },
+    {
+      "lane": "direct",
+      "fault": "missing",
+      "seconds": 0.1875245000119321,
+      "records": [
+        {
+          "action": "build",
+          "code": "ModuleNotFoundError",
+          "signal": "dependency"
+        }
+      ]
+    },
+    {
+      "lane": "amp",
+      "fault": "missing",
+      "seconds": 0.19186170000466518,
+      "records": [
+        {
+          "action": "build",
+          "code": "ModuleNotFoundError",
+          "signal": "dependency"
+        }
+      ]
+    },
+    {
+      "lane": "amp",
+      "fault": "clean",
+      "seconds": 0.21431470001698472,
+      "records": [
+        {
+          "action": "build",
+          "output": {
+            "location": "vortex.json",
+            "sha256": "fd4a05620651876a928358ed71cb8268e739850d5d646436945b74fb90b4f201"
+          },
+          "signal": "open"
+        },
+        {
+          "action": "test",
+          "detail": "Intended Taylor\u2013Green decay verified",
+          "signal": "pass",
+          "verdict": "PASS"
+        }
+      ]
+    },
+    {
+      "lane": "direct",
+      "fault": "clean",
+      "seconds": 0.19664300000295043,
+      "records": [
+        {
+          "action": "build",
+          "output": {
+            "location": "vortex.json",
+            "sha256": "fd4a05620651876a928358ed71cb8268e739850d5d646436945b74fb90b4f201"
+          },
+          "signal": "open"
+        },
+        {
+          "action": "test",
+          "detail": "Intended Taylor\u2013Green decay verified",
+          "signal": "pass",
+          "verdict": "PASS"
+        }
+      ]
+    },
+    {
+      "lane": "amp",
+      "fault": "shared",
+      "seconds": 0.2034939999866765,
+      "records": [
+        {
+          "action": "build",
+          "output": {
+            "location": "vortex.json",
+            "sha256": "539a597be298894028c12c6b349a0934f108fcd1875a9a22e86e0dfd561dc4ea"
+          },
+          "signal": "open"
+        },
+        {
+          "action": "test",
+          "detail": "Decay inconsistent with the intended viscosity and grid",
+          "signal": "failed",
+          "verdict": "FAIL"
+        }
+      ]
+    },
+    {
+      "lane": "direct",
+      "fault": "shared",
+      "seconds": 0.197851000004448,
+      "records": [
+        {
+          "action": "build",
+          "output": {
+            "location": "vortex.json",
+            "sha256": "539a597be298894028c12c6b349a0934f108fcd1875a9a22e86e0dfd561dc4ea"
+          },
+          "signal": "open"
+        },
+        {
+          "action": "test",
+          "detail": "Decay inconsistent with the intended viscosity and grid",
+          "signal": "failed",
+          "verdict": "FAIL"
+        }
+      ]
+    },
+    {
+      "lane": "amp",
+      "fault": "corrupt",
+      "seconds": 0.20703260001027957,
+      "records": [
+        {
+          "action": "build",
+          "output": {
+            "location": "vortex.json",
+            "sha256": "fd4a05620651876a928358ed71cb8268e739850d5d646436945b74fb90b4f201"
+          },
+          "signal": "open"
+        },
+        {
+          "action": "test",
+          "detail": "Evidence size or digest mismatch",
+          "signal": "failed",
+          "verdict": "FAIL"
+        }
+      ]
+    },
+    {
+      "lane": "direct",
+      "fault": "corrupt",
+      "seconds": 0.20933180002612062,
+      "records": [
+        {
+          "action": "build",
+          "output": {
+            "location": "vortex.json",
+            "sha256": "fd4a05620651876a928358ed71cb8268e739850d5d646436945b74fb90b4f201"
+          },
+          "signal": "open"
+        },
+        {
+          "action": "test",
+          "detail": "Evidence size or digest mismatch",
+          "signal": "failed",
+          "verdict": "FAIL"
+        }
+      ]
+    },
+    {
+      "lane": "amp",
+      "fault": "missing",
+      "seconds": 0.19120020000264049,
+      "records": [
+        {
+          "action": "build",
+          "code": "ModuleNotFoundError",
+          "signal": "dependency"
+        }
+      ]
+    },
+    {
+      "lane": "direct",
+      "fault": "missing",
+      "seconds": 0.18591549998382106,
+      "records": [
+        {
+          "action": "build",
+          "code": "ModuleNotFoundError",
+          "signal": "dependency"
+        }
+      ]
+    },
+    {
+      "lane": "direct",
+      "fault": "clean",
+      "seconds": 0.2104140000010375,
+      "records": [
+        {
+          "action": "build",
+          "output": {
+            "location": "vortex.json",
+            "sha256": "fd4a05620651876a928358ed71cb8268e739850d5d646436945b74fb90b4f201"
+          },
+          "signal": "open"
+        },
+        {
+          "action": "test",
+          "detail": "Intended Taylor\u2013Green decay verified",
+          "signal": "pass",
+          "verdict": "PASS"
+        }
+      ]
+    },
+    {
+      "lane": "amp",
+      "fault": "clean",
+      "seconds": 0.20420489998650737,
+      "records": [
+        {
+          "action": "build",
+          "output": {
+            "location": "vortex.json",
+            "sha256": "fd4a05620651876a928358ed71cb8268e739850d5d646436945b74fb90b4f201"
+          },
+          "signal": "open"
+        },
+        {
+          "action": "test",
+          "detail": "Intended Taylor\u2013Green decay verified",
+          "signal": "pass",
+          "verdict": "PASS"
+        }
+      ]
+    },
+    {
+      "lane": "direct",
+      "fault": "shared",
+      "seconds": 0.21250349999172613,
+      "records": [
+        {
+          "action": "build",
+          "output": {
+            "location": "vortex.json",
+            "sha256": "539a597be298894028c12c6b349a0934f108fcd1875a9a22e86e0dfd561dc4ea"
+          },
+          "signal": "open"
+        },
+        {
+          "action": "test",
+          "detail": "Decay inconsistent with the intended viscosity and grid",
+          "signal": "failed",
+          "verdict": "FAIL"
+        }
+      ]
+    },
+    {
+      "lane": "amp",
+      "fault": "shared",
+      "seconds": 0.20693640000536107,
+      "records": [
+        {
+          "action": "build",
+          "output": {
+            "location": "vortex.json",
+            "sha256": "539a597be298894028c12c6b349a0934f108fcd1875a9a22e86e0dfd561dc4ea"
+          },
+          "signal": "open"
+        },
+        {
+          "action": "test",
+          "detail": "Decay inconsistent with the intended viscosity and grid",
+          "signal": "failed",
+          "verdict": "FAIL"
+        }
+      ]
+    },
+    {
+      "lane": "direct",
+      "fault": "corrupt",
+      "seconds": 0.21969369999715127,
+      "records": [
+        {
+          "action": "build",
+          "output": {
+            "location": "vortex.json",
+            "sha256": "fd4a05620651876a928358ed71cb8268e739850d5d646436945b74fb90b4f201"
+          },
+          "signal": "open"
+        },
+        {
+          "action": "test",
+          "detail": "Evidence size or digest mismatch",
+          "signal": "failed",
+          "verdict": "FAIL"
+        }
+      ]
+    },
+    {
+      "lane": "amp",
+      "fault": "corrupt",
+      "seconds": 0.22923640001681633,
+      "records": [
+        {
+          "action": "build",
+          "output": {
+            "location": "vortex.json",
+            "sha256": "fd4a05620651876a928358ed71cb8268e739850d5d646436945b74fb90b4f201"
+          },
+          "signal": "open"
+        },
+        {
+          "action": "test",
+          "detail": "Evidence size or digest mismatch",
+          "signal": "failed",
+          "verdict": "FAIL"
+        }
+      ]
+    },
+    {
+      "lane": "direct",
+      "fault": "missing",
+      "seconds": 0.2294654000143055,
+      "records": [
+        {
+          "action": "build",
+          "code": "ModuleNotFoundError",
+          "signal": "dependency"
+        }
+      ]
+    },
+    {
+      "lane": "amp",
+      "fault": "missing",
+      "seconds": 0.1980145999987144,
+      "records": [
+        {
+          "action": "build",
+          "code": "ModuleNotFoundError",
+          "signal": "dependency"
+        }
+      ]
+    },
+    {
+      "lane": "amp",
+      "fault": "clean",
+      "seconds": 0.2024950000050012,
+      "records": [
+        {
+          "action": "build",
+          "output": {
+            "location": "vortex.json",
+            "sha256": "fd4a05620651876a928358ed71cb8268e739850d5d646436945b74fb90b4f201"
+          },
+          "signal": "open"
+        },
+        {
+          "action": "test",
+          "detail": "Intended Taylor\u2013Green decay verified",
+          "signal": "pass",
+          "verdict": "PASS"
+        }
+      ]
+    },
+    {
+      "lane": "direct",
+      "fault": "clean",
+      "seconds": 0.19577940000453964,
+      "records": [
+        {
+          "action": "build",
+          "output": {
+            "location": "vortex.json",
+            "sha256": "fd4a05620651876a928358ed71cb8268e739850d5d646436945b74fb90b4f201"
+          },
+          "signal": "open"
+        },
+        {
+          "action": "test",
+          "detail": "Intended Taylor\u2013Green decay verified",
+          "signal": "pass",
+          "verdict": "PASS"
+        }
+      ]
+    },
+    {
+      "lane": "amp",
+      "fault": "shared",
+      "seconds": 0.20473279998986982,
+      "records": [
+        {
+          "action": "build",
+          "output": {
+            "location": "vortex.json",
+            "sha256": "539a597be298894028c12c6b349a0934f108fcd1875a9a22e86e0dfd561dc4ea"
+          },
+          "signal": "open"
+        },
+        {
+          "action": "test",
+          "detail": "Decay inconsistent with the intended viscosity and grid",
+          "signal": "failed",
+          "verdict": "FAIL"
+        }
+      ]
+    },
+    {
+      "lane": "direct",
+      "fault": "shared",
+      "seconds": 0.20131139998557046,
+      "records": [
+        {
+          "action": "build",
+          "output": {
+            "location": "vortex.json",
+            "sha256": "539a597be298894028c12c6b349a0934f108fcd1875a9a22e86e0dfd561dc4ea"
+          },
+          "signal": "open"
+        },
+        {
+          "action": "test",
+          "detail": "Decay inconsistent with the intended viscosity and grid",
+          "signal": "failed",
+          "verdict": "FAIL"
+        }
+      ]
+    },
+    {
+      "lane": "amp",
+      "fault": "corrupt",
+      "seconds": 0.2109251000219956,
+      "records": [
+        {
+          "action": "build",
+          "output": {
+            "location": "vortex.json",
+            "sha256": "fd4a05620651876a928358ed71cb8268e739850d5d646436945b74fb90b4f201"
+          },
+          "signal": "open"
+        },
+        {
+          "action": "test",
+          "detail": "Evidence size or digest mismatch",
+          "signal": "failed",
+          "verdict": "FAIL"
+        }
+      ]
+    },
+    {
+      "lane": "direct",
+      "fault": "corrupt",
+      "seconds": 0.20182010001735762,
+      "records": [
+        {
+          "action": "build",
+          "output": {
+            "location": "vortex.json",
+            "sha256": "fd4a05620651876a928358ed71cb8268e739850d5d646436945b74fb90b4f201"
+          },
+          "signal": "open"
+        },
+        {
+          "action": "test",
+          "detail": "Evidence size or digest mismatch",
+          "signal": "failed",
+          "verdict": "FAIL"
+        }
+      ]
+    },
+    {
+      "lane": "amp",
+      "fault": "missing",
+      "seconds": 0.199023200024385,
+      "records": [
+        {
+          "action": "build",
+          "code": "ModuleNotFoundError",
+          "signal": "dependency"
+        }
+      ]
+    },
+    {
+      "lane": "direct",
+      "fault": "missing",
+      "seconds": 0.23729429999366403,
+      "records": [
+        {
+          "action": "build",
+          "code": "ModuleNotFoundError",
+          "signal": "dependency"
+        }
+      ]
+    },
+    {
+      "lane": "direct",
+      "fault": "clean",
+      "seconds": 0.24773580001783557,
+      "records": [
+        {
+          "action": "build",
+          "output": {
+            "location": "vortex.json",
+            "sha256": "fd4a05620651876a928358ed71cb8268e739850d5d646436945b74fb90b4f201"
+          },
+          "signal": "open"
+        },
+        {
+          "action": "test",
+          "detail": "Intended Taylor\u2013Green decay verified",
+          "signal": "pass",
+          "verdict": "PASS"
+        }
+      ]
+    },
+    {
+      "lane": "amp",
+      "fault": "clean",
+      "seconds": 0.245919299981324,
+      "records": [
+        {
+          "action": "build",
+          "output": {
+            "location": "vortex.json",
+            "sha256": "fd4a05620651876a928358ed71cb8268e739850d5d646436945b74fb90b4f201"
+          },
+          "signal": "open"
+        },
+        {
+          "action": "test",
+          "detail": "Intended Taylor\u2013Green decay verified",
+          "signal": "pass",
+          "verdict": "PASS"
+        }
+      ]
+    },
+    {
+      "lane": "direct",
+      "fault": "shared",
+      "seconds": 0.24780049998662435,
+      "records": [
+        {
+          "action": "build",
+          "output": {
+            "location": "vortex.json",
+            "sha256": "539a597be298894028c12c6b349a0934f108fcd1875a9a22e86e0dfd561dc4ea"
+          },
+          "signal": "open"
+        },
+        {
+          "action": "test",
+          "detail": "Decay inconsistent with the intended viscosity and grid",
+          "signal": "failed",
+          "verdict": "FAIL"
+        }
+      ]
+    },
+    {
+      "lane": "amp",
+      "fault": "shared",
+      "seconds": 0.21747959998901933,
+      "records": [
+        {
+          "action": "build",
+          "output": {
+            "location": "vortex.json",
+            "sha256": "539a597be298894028c12c6b349a0934f108fcd1875a9a22e86e0dfd561dc4ea"
+          },
+          "signal": "open"
+        },
+        {
+          "action": "test",
+          "detail": "Decay inconsistent with the intended viscosity and grid",
+          "signal": "failed",
+          "verdict": "FAIL"
+        }
+      ]
+    },
+    {
+      "lane": "direct",
+      "fault": "corrupt",
+      "seconds": 0.24085299999569543,
+      "records": [
+        {
+          "action": "build",
+          "output": {
+            "location": "vortex.json",
+            "sha256": "fd4a05620651876a928358ed71cb8268e739850d5d646436945b74fb90b4f201"
+          },
+          "signal": "open"
+        },
+        {
+          "action": "test",
+          "detail": "Evidence size or digest mismatch",
+          "signal": "failed",
+          "verdict": "FAIL"
+        }
+      ]
+    },
+    {
+      "lane": "amp",
+      "fault": "corrupt",
+      "seconds": 0.2502377000055276,
+      "records": [
+        {
+          "action": "build",
+          "output": {
+            "location": "vortex.json",
+            "sha256": "fd4a05620651876a928358ed71cb8268e739850d5d646436945b74fb90b4f201"
+          },
+          "signal": "open"
+        },
+        {
+          "action": "test",
+          "detail": "Evidence size or digest mismatch",
+          "signal": "failed",
+          "verdict": "FAIL"
+        }
+      ]
+    },
+    {
+      "lane": "direct",
+      "fault": "missing",
+      "seconds": 0.2140988000028301,
+      "records": [
+        {
+          "action": "build",
+          "code": "ModuleNotFoundError",
+          "signal": "dependency"
+        }
+      ]
+    },
+    {
+      "lane": "amp",
+      "fault": "missing",
+      "seconds": 0.19411260000197217,
+      "records": [
+        {
+          "action": "build",
+          "code": "ModuleNotFoundError",
+          "signal": "dependency"
+        }
+      ]
+    }
+  ],
+  "hard_process_loss": [
+    {
+      "lane": "amp",
+      "termination_code": 1,
+      "resume_seconds": 0.1943580000079237,
+      "human_resume_commands": 1,
+      "checkpoint_before_resume": {
+        "location": "checkpoint.json",
+        "sha256": "b42bc4386f7e3e28759af76d1cfbb90824e516633641c0cde4f625c81b741383"
+      },
+      "reconstructed_sha256": {
+        "checkpoint.json": "fae86b51c7b9f16bb4e8abbbd02d48f9b78f4ada2b89cb4d89cd99adba8ffc83",
+        "evidence.json": "59a081706a2355ef44d57344d9788c0a432a4761048619d8add8800da12e88d4",
+        "vortex.json": "fd4a05620651876a928358ed71cb8268e739850d5d646436945b74fb90b4f201"
+      },
+      "checkpoint_corruption_control": "rejected"
+    },
+    {
+      "lane": "direct",
+      "termination_code": 1,
+      "resume_seconds": 0.19061960000544786,
+      "human_resume_commands": 1,
+      "checkpoint_before_resume": {
+        "location": "checkpoint.json",
+        "sha256": "a76261957be68385dc5e475462065c6f64e805a54747c16bc37cf3fc2d2e166a"
+      },
+      "reconstructed_sha256": {
+        "checkpoint.json": "afdfc1743d736d19e3e645e0ea26046d1d7a2950ca000cfd99f782b3a088d0ed",
+        "evidence.json": "59a081706a2355ef44d57344d9788c0a432a4761048619d8add8800da12e88d4",
+        "vortex.json": "fd4a05620651876a928358ed71cb8268e739850d5d646436945b74fb90b4f201"
+      },
+      "checkpoint_corruption_control": "rejected"
+    }
+  ]
+}
