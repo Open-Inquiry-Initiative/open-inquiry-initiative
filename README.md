@@ -10,6 +10,8 @@ Read our [institutional manifesto](MANIFESTO.md).
 
 ## Start here
 
+- [Public accessibility and reproducible research standard (OII-PAR-001)](OII-PAR-001.md) — how anyone can understand, experience, reproduce, contribute to or extend our research.
+
 - [Public project map](PROJECTS.md) for the projects and research directions in this preview.
 - [Research status and evidence policy](RESEARCH_STATUS.md) for how we classify claims.
 - [Contributing](CONTRIBUTING.md) for corrections, reproduction reports, and questions.
