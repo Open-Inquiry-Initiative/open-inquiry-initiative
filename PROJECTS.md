@@ -29,6 +29,8 @@ Across the 25 synthetic scheduling instances, OCS scored better than the include
 
 ## Research directions
 
+- **[OII-PECE-001 — Persistent Experiential Computing Environment](research/OII-PECE-001/README.md)** — proposed synthetic cognitive and experiential convergence architecture; qualification and integration pending.
+
 - **[OII-AKR-001 — Ancient Knowledge Reexamination](research/OII-AKR-001/README.md)** — public research charter; first branch OII-HERM-001 examines Hermetic literature, followed by cross-cultural historical texts. Preliminary hypotheses only; corpus acquisition, controls and validation pending.
 
 - **[RABE-MATH-001 — Recursive Examination of Mathematical Foundations](research/RABE-MATH-001/README.md)** — public research charter; proposed methodology, no experimental validation yet. Initial case study: Gödel's incompleteness theorems. Implementation deferred.
