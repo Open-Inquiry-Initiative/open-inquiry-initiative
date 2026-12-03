@@ -1,0 +1,54 @@
+{
+  "python": "3.15.2",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "rows": [
+    {
+      "records": 1000,
+      "added": 1000,
+      "ingest_s": 0.05357230000663549,
+      "verify_s": 0.018489899986889213,
+      "page_and_json_s": 0.002303599991137162,
+      "payload_bytes": 52601,
+      "checkpoint": [
+        1000,
+        "c4f45d229e4085a37a50140326acd0bb1eb6916cdc46f927936258a9483d4492"
+      ]
+    },
+    {
+      "records": 10000,
+      "added": 9000,
+      "ingest_s": 0.4892235000152141,
+      "verify_s": 0.20143290000851266,
+      "page_and_json_s": 0.0021527000062633306,
+      "payload_bytes": 53401,
+      "checkpoint": [
+        10000,
+        "0c7276623dcbfe6e66d247b115b13d92ac0fa9de3cdc3707a42b97bd7d1ba525"
+      ]
+    },
+    {
+      "records": 100000,
+      "added": 90000,
+      "ingest_s": 5.085735400003614,
+      "verify_s": 2.083850099996198,
+      "page_and_json_s": 0.001728000002913177,
+      "payload_bytes": 54201,
+      "checkpoint": [
+        100000,
+        "eb446f6af18a4108ee038204fc3e385d19293031e4e27d209fb5471671c3d3d9"
+      ]
+    },
+    {
+      "records": 1000000,
+      "added": 900000,
+      "ingest_s": 52.697351999988314,
+      "verify_s": 21.244062599987956,
+      "page_and_json_s": 0.0017401000077370554,
+      "payload_bytes": 55001,
+      "checkpoint": [
+        1000000,
+        "67c486b634135d4260572c9104133e36554c6829906bcafd5765f200926ec0bf"
+      ]
+    }
+  ]
+}

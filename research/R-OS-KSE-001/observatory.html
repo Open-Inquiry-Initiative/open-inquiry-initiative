@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cognitive Observatory</title>
+<style>
+:root{color-scheme:dark;font:16px system-ui;background:#101823;color:#e5edf7}
+body{max-width:1040px;margin:3rem auto;padding:0 1rem}
+header{display:flex;justify-content:space-between;align-items:center;gap:1rem}
+a{color:#a9d9ff} h1{font-weight:600;letter-spacing:-.035em}
+nav,section{background:#172333;border:1px solid #31425a;padding:1rem;border-radius:12px;margin-bottom:1rem}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:.8rem}
+button,select{font:inherit;padding:.4rem .65rem} button:focus-visible,select:focus-visible{outline:2px solid #93edce}
+#graph{position:relative;height:380px;overflow:hidden;background:radial-gradient(#25344b 1px,transparent 1px) 0 0/18px 18px}
+canvas{position:absolute;inset:0;width:100%;height:100%}
+.node{position:absolute;translate:-50% -50%;border:1px solid;border-radius:8px;background:#152234;color:var(--color)}
+table{width:100%;border-collapse:collapse;text-align:left} td,th{padding:.5em;border-bottom:1px solid #31425a}
+pre{white-space:pre-wrap;overflow-wrap:anywhere} #status{color:#abbdd3}
+</style>
+<header><div><h1>Cognitive Observatory</h1><p>Synthetic research ledger</p></div>
+<a href="http://127.0.0.1:8765/">Open local OCC queue</a></header>
+<nav>
+<label>Layout <select id="mode"><option>Cluster</option><option>Sphere</option><option>Wheel</option><option>Table</option></select></label>
+<label>As of record <input id="timeline" type="range" min="0" value="0"> <output id="at"></output></label>
+<button id="prev">Previous page</button><button id="next">Next page</button>
+</nav>
+<p id="status" role="status"></p>
+<section id="graph" aria-label="Research dependency graph"></section>
+<section><h2>Record inspector</h2><pre id="details">Select a record to inspect its lineage and provenance.</pre></section>
+<section><h2>Hydra activity</h2><ul id="activity"></ul></section>
+<script>
+const get = id => document.getElementById(id);
+const colors = {evidence:"#93edce",inference:"#abccff",speculation:"#ffcd88"};
+const graph = get("graph"), time = get("timeline"), mode = get("mode");
+let offset = 0, cursorHistory = [], rows = [], request = 0;
+function inspect(row) { get("details").textContent = JSON.stringify(row, null, 2); }
+function node(row) {
+  const button = document.createElement("button");
+  button.textContent = row.id;
+  button.setAttribute("aria-label", row.id + " " + row.class + " " + row.text);
+  button.addEventListener("click", () => inspect(row));
+  return button;
+}
+function draw() {
+  graph.replaceChildren();
+  graph.style.height = mode.value === "Table" ? "auto" : "";
+  if (mode.value === "Table") {
+    const table = document.createElement("table");
+    const headings = table.createTHead().insertRow();
+    for (const title of ["Record","Claim", "Class","Uncertainty","Dependencies"]) {
+      const th = document.createElement("th"); th.textContent = title; headings.append(th);
+    }
+    for (const row of rows) {
+      const tr = table.insertRow(); tr.insertCell().append(node(row));
+      for (const value of [row.text,row.class,row.uncertainty,row.deps.join(", ")]) {
+        tr.insertCell().textContent = value;
+      }
+    }
+    graph.append(table); return;
+  }
+  const canvas = document.createElement("canvas");
+  const w = canvas.width = graph.clientWidth, h = canvas.height = graph.clientHeight;
+  graph.append(canvas);
+  const points = new Map();
+  rows.forEach((row, i) => {
+    const angle = (2 * Math.PI * i) / rows.length;
+    let x = 0.5 + 0.4 * Math.cos(angle);
+    let y = 0.5 + 0.4 * Math.sin(angle);
+    if (mode.value === "Cluster") {
+      x = 0.2 + Object.keys(colors).indexOf(row.class) * 0.3;
+      y = (i + 1) / (rows.length + 1);
+    }
+    if (mode.value === "Sphere") {
+      const height = 1 - 2 * (i + 0.5) / rows.length;
+      x = 0.5 + 0.4 * Math.sqrt(1 - height ** 2) * Math.cos(i * 2.39996);
+      y = 0.5 + 0.4 * height;
+    }
+    points.set(row.id, [w*x,h*y]);
+    const button = node(row); button.className = "node";
+    button.style.left = x*100 + "%"; button.style.top = y*100 + "%";
+    button.style.setProperty("--color", colors[row.class]); graph.append(button);
+  });
+  const ctx = canvas.getContext("2d");
+  for (const row of rows) for (const dep of row.deps) {
+    if (!points.has(dep)) continue;
+    ctx.strokeStyle = colors[row.class];
+    ctx.setLineDash(row.class === "evidence" ? [] : [4,5]);
+    ctx.beginPath(); ctx.moveTo(...points.get(row.id)); ctx.lineTo(...points.get(dep)); ctx.stroke();
+  }
+}
+async function load(at) {
+  const id = ++request;
+  try {
+    const response = await fetch("/records?after=" + offset + (at === undefined ? "" : "&at=" + at));
+    if (!response.ok) throw new Error("Request failed");
+    const data = await response.json();
+    if (id !== request) return;
+    rows = data.rows;
+    time.max = data.head; time.value = data.at; get("at").value = data.at;
+    get("prev").disabled = !cursorHistory.length;
+    get("next").disabled = rows.length < 200 || rows.at(-1).seq >= data.at;
+    get("status").textContent = rows.length + " visible records. Dashed edges indicate inference or speculation.";
+    get("activity").replaceChildren();
+    for (const row of rows.filter(row => row.kind === "association" && row.origin === "ai")) {
+      const item = document.createElement("li"); item.append(node(row), " · " + row.text);
+      get("activity").append(item);
+    }
+    get("details").textContent = "Select a record to inspect its lineage and provenance.";
+    draw();
+  } catch (error) { if (id === request) get("status").textContent = error.message; }
+}
+time.oninput = () => { offset = 0; cursorHistory = []; load(time.value); };
+get("prev").onclick = () => { offset = cursorHistory.pop(); load(time.value); };
+get("next").onclick = () => { cursorHistory.push(offset); offset = rows.at(-1).seq; load(time.value); };
+mode.onchange = draw;
+addEventListener("resize", draw);
+load();
+</script>
