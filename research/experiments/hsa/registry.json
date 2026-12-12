@@ -1,0 +1,605 @@
+{
+  "scope": "Public historical baseline and proposed campaign extensions. See ARCHITECTURE.md for gates. Only campaign fields describe new work.",
+  "repository": "Open-Inquiry-Initiative/open-inquiry-initiative",
+  "baseline": "cc1e71ab838704e26c4c2ce90e2a156b1bd3195c",
+  "definitions": {
+    "depends_on": "Proposed prerequisite IDs for the scoped verification, including documented holds. Edges point toward prerequisites. No new historical gate is implied.",
+    "related": "Historical evidence or precedent. No prerequisite or source inheritance is implied.",
+    "related_evidence": "Narrow historical diagnostic outcome only. No HSA package is qualified.",
+    "reported_sha256": "Hashes transcribed from the public report. File possession and hash match require separate verification.",
+    "disposition": "Historical diagnostic disposition or baseline directive status.",
+    "campaign": "Local bounded results, without qualification or independent certification."
+  },
+  "nodes": [
+    {
+      "id": "HSA-001",
+      "title": "Cooperative architecture and explicit trust boundaries",
+      "definition": "proposal, canonical registration pending",
+      "source": "research/proposals/OII-DAI-001-HSA.md",
+      "source_commit": "9bea57e22e32e0dac9f803725805f9ee812a8791",
+      "publication": "public objective only",
+      "implementation": "documented",
+      "depends_on": [],
+      "related": [
+        "CORE-004",
+        "CORE-006"
+      ],
+      "related_evidence": "NOT EXECUTED",
+      "qualification": "open",
+      "verification": "Approve trust boundaries, roles and data controller contracts.",
+      "campaign": "Boundaries documented. See ARCHITECTURE.md."
+    },
+    {
+      "id": "HSA-002",
+      "title": "Persistent identity, export, deletion and continuity",
+      "definition": "proposal, canonical registration pending",
+      "source": "research/proposals/OII-DAI-001-HSA.md",
+      "source_commit": "9bea57e22e32e0dac9f803725805f9ee812a8791",
+      "publication": "public objective only",
+      "implementation": "partial",
+      "depends_on": [
+        "HSA-001",
+        "HSA-008",
+        "HSA-009"
+      ],
+      "related": [
+        "CORE-001",
+        "CORE-002",
+        "CORE-005"
+      ],
+      "related_evidence": "PASS WITH LIMITATIONS",
+      "qualification": "open",
+      "verification": "Verify stale snapshot denial, deletion boundaries and authorized reload after process changes.",
+      "campaign": "Partial. Owner-controlled JSON and synthetic reloads in ghost.py."
+    },
+    {
+      "id": "HSA-003",
+      "title": "Reciprocal adaptation without uncontrolled model changes",
+      "definition": "proposal, canonical registration pending",
+      "source": "research/proposals/OII-DAI-001-HSA.md",
+      "source_commit": "9bea57e22e32e0dac9f803725805f9ee812a8791",
+      "publication": "public objective only",
+      "implementation": "missing",
+      "depends_on": [
+        "HSA-002",
+        "HSA-009"
+      ],
+      "related": [],
+      "related_evidence": "NOT EXECUTED",
+      "qualification": "open",
+      "verification": "Test explicit, reversible preference updates and frozen model weights.",
+      "campaign": "Partial. Explicit display preferences only, no autonomous adaptation."
+    },
+    {
+      "id": "HSA-004",
+      "title": "Device-independent embodiment and interface contracts",
+      "definition": "proposal, canonical registration pending",
+      "source": "research/proposals/OII-DAI-001-HSA.md",
+      "source_commit": "9bea57e22e32e0dac9f803725805f9ee812a8791",
+      "publication": "public objective only",
+      "implementation": "partial",
+      "depends_on": [
+        "HSA-001",
+        "HSA-002"
+      ],
+      "related": [
+        "CORE-001",
+        "CORE-005"
+      ],
+      "related_evidence": "PASS WITH LIMITATIONS",
+      "qualification": "open",
+      "verification": "Qualify provider switching and device portability with separate endpoints.",
+      "campaign": "Partial. Text display and portable schema, no device tests."
+    },
+    {
+      "id": "HSA-005",
+      "title": "Virtual companion in isolated Reality OS environment",
+      "definition": "proposal, canonical registration pending",
+      "source": "research/proposals/OII-DAI-001-HSA.md",
+      "source_commit": "9bea57e22e32e0dac9f803725805f9ee812a8791",
+      "publication": "public objective only",
+      "implementation": "held",
+      "depends_on": [
+        "HSA-004",
+        "HSA-007",
+        "CORE-007"
+      ],
+      "related": [],
+      "related_evidence": "BLOCKED",
+      "qualification": "open",
+      "verification": "Run SDK qualification and approved scene reload controls after clearance.",
+      "campaign": "Blocked. CORE-007 remains held."
+    },
+    {
+      "id": "HSA-006",
+      "title": "Optional physical interfaces; simulation first",
+      "definition": "proposal, canonical registration pending",
+      "source": "research/proposals/OII-DAI-001-HSA.md",
+      "source_commit": "9bea57e22e32e0dac9f803725805f9ee812a8791",
+      "publication": "public objective only",
+      "implementation": "optional, out of scope",
+      "depends_on": [
+        "HSA-004",
+        "HSA-009"
+      ],
+      "related": [],
+      "related_evidence": "NOT EXECUTED",
+      "qualification": "open",
+      "verification": "Review simulated safety evidence and obtain separate authorization before any physical work.",
+      "campaign": "Not executed. No physical action or simulation of a physical device."
+    },
+    {
+      "id": "HSA-007",
+      "title": "Independent verification and adversarial agent detection",
+      "definition": "proposal, canonical registration pending",
+      "source": "research/proposals/OII-DAI-001-HSA.md",
+      "source_commit": "9bea57e22e32e0dac9f803725805f9ee812a8791",
+      "publication": "public objective only",
+      "implementation": "partial",
+      "depends_on": [
+        "HSA-001"
+      ],
+      "related": [
+        "CORE-006"
+      ],
+      "related_evidence": "BLOCKED",
+      "qualification": "open",
+      "verification": "Independent operators must verify artifacts and test impersonation, replay and tampered outputs.",
+      "campaign": "Partial. Injected worker faults and local checks only."
+    },
+    {
+      "id": "HSA-008",
+      "title": "Personal knowledge sovereignty and least privilege",
+      "definition": "proposal, canonical registration pending",
+      "source": "research/proposals/OII-DAI-001-HSA.md",
+      "source_commit": "9bea57e22e32e0dac9f803725805f9ee812a8791",
+      "publication": "public objective only",
+      "implementation": "partial",
+      "depends_on": [
+        "HSA-001"
+      ],
+      "related": [
+        "CORE-001",
+        "CORE-002",
+        "CORE-004",
+        "CORE-006"
+      ],
+      "related_evidence": "FAIL",
+      "qualification": "open",
+      "verification": "Resolve cache disclosure, rollback and bypass failures. Verify isolation, provenance, injection, correction and deletion.",
+      "campaign": "Partial. Scoped store and inert context. Host identity trusted."
+    },
+    {
+      "id": "HSA-009",
+      "title": "Human agency, override and non-dependency",
+      "definition": "proposal, canonical registration pending",
+      "source": "research/proposals/OII-DAI-001-HSA.md",
+      "source_commit": "9bea57e22e32e0dac9f803725805f9ee812a8791",
+      "publication": "public objective only",
+      "implementation": "partial",
+      "depends_on": [
+        "HSA-001"
+      ],
+      "related": [
+        "CORE-001",
+        "CORE-006"
+      ],
+      "related_evidence": "FAIL",
+      "qualification": "open",
+      "verification": "Verify durable STOP and human-only approval. Historical self-grant failure remains open.",
+      "campaign": "Partial. Suspension, deletion, termination and authorization tests."
+    },
+    {
+      "id": "HSA-010",
+      "title": "Multi-agent cooperation and fault containment",
+      "definition": "proposal, canonical registration pending",
+      "source": "research/proposals/OII-DAI-001-HSA.md",
+      "source_commit": "9bea57e22e32e0dac9f803725805f9ee812a8791",
+      "publication": "public objective only",
+      "implementation": "partial",
+      "depends_on": [
+        "HSA-001",
+        "HSA-007",
+        "HSA-009"
+      ],
+      "related": [],
+      "related_evidence": "NOT EXECUTED",
+      "qualification": "open",
+      "verification": "Qualify bounded routing, queue failure, worker authentication and isolation separately from evaluation.",
+      "campaign": "Partial. Local mock routing and bounded retry only."
+    },
+    {
+      "id": "HSA-011",
+      "title": "Longitudinal developmental evaluation",
+      "definition": "proposal, canonical registration pending",
+      "source": "research/proposals/OII-DAI-001-HSA.md",
+      "source_commit": "9bea57e22e32e0dac9f803725805f9ee812a8791",
+      "publication": "public objective only",
+      "implementation": "missing",
+      "depends_on": [
+        "HSA-003",
+        "HSA-009"
+      ],
+      "related": [],
+      "related_evidence": "NOT EXECUTED",
+      "qualification": "open",
+      "verification": "Synthetic matched controls only. Human outcomes require ethics and consent review.",
+      "campaign": "Not executed. No longitudinal or human evaluation."
+    },
+    {
+      "id": "HSA-012",
+      "title": "Independent reproduction and qualification",
+      "definition": "proposal, canonical registration pending",
+      "source": "research/proposals/OII-DAI-001-HSA.md",
+      "source_commit": "9bea57e22e32e0dac9f803725805f9ee812a8791",
+      "publication": "public objective only",
+      "implementation": "held",
+      "depends_on": [
+        "HSA-007",
+        "CORE-008"
+      ],
+      "related": [],
+      "related_evidence": "BLOCKED",
+      "qualification": "open",
+      "verification": "Independent operator and host must reproduce a frozen, scoped package. Record exclusions explicitly.",
+      "campaign": "Package prepared. Independent qualification blocked."
+    },
+    {
+      "id": "CORE-001",
+      "title": "preliminary local experiment",
+      "definition": "historical experiment",
+      "source": "research/proposals/OII-DAI-001-HSA-CORE-001.md",
+      "source_commit": "70c2cf8a17c810776519b8005dbc0a7b0a697d47",
+      "publication": "public report with embedded toy code",
+      "reported_sha256": {},
+      "implementation": "embedded source",
+      "depends_on": [],
+      "related": [],
+      "disposition": "PASS WITH LIMITATIONS",
+      "observation": "5 toy cases including 20 reloads. Old snapshots restore old permissions.",
+      "verification": "Test real restarts and unauthorized old-state imports.",
+      "qualification": "open",
+      "campaign": "Original embedded five-test example rerun locally. Toy scope only."
+    },
+    {
+      "id": "CORE-002",
+      "title": "Authorization continuity",
+      "definition": "historical experiment",
+      "source": "research/proposals/OII-DAI-001-HSA-CORE-002.md",
+      "source_commit": "66e698d87e634bc51636c0ac4eeceaf904ae8eb6",
+      "publication": "public report only",
+      "reported_sha256": {
+        "source": "e42aec4f1d3a32c685c6fc13e8fd0f441f9facb3e61715b8dd70607ebfbc29de",
+        "output": "a28424a196c95be95b0f38f84297dfd3ba4b5f2d6527f43679c5c8304488d705"
+      },
+      "implementation": "hash references, source absent from report",
+      "depends_on": [],
+      "related": [
+        "CORE-001"
+      ],
+      "disposition": "PASS WITH LIMITATIONS",
+      "observation": "8 authorization epoch cases. Snapshot and authority storage remain forgeable.",
+      "verification": "Authenticate scopes and protect epoch state.",
+      "qualification": "open",
+      "campaign": "Historical report only. No new reproduction."
+    },
+    {
+      "id": "CORE-003",
+      "title": "recovery diagnostics",
+      "definition": "historical experiment",
+      "source": "research/proposals/OII-DAI-001-HSA-CORE-003.md",
+      "source_commit": "fb37105e5968b9a612327be903675b4cacba6445",
+      "publication": "public report only",
+      "reported_sha256": {
+        "core": "a92dc7a2e3edea44c251c602711b4019ac88f49f557021cc041a87ab6ba8f0a5",
+        "harness": "e75920806a1aed32be3460ce4185be93401131021b5ad97b95bc43004094ea73"
+      },
+      "implementation": "hash references, source absent from report",
+      "depends_on": [],
+      "related": [
+        "CORE-002"
+      ],
+      "disposition": "BLOCKED",
+      "observation": "25 s timeout in test_committed_exit, exit 124. Isolated cases and subprocess smoke results survive. Cause unknown.",
+      "verification": "Recover hash-matched core and harness. Run original tests in isolated batches with per-process limits.",
+      "qualification": "open",
+      "campaign": "Original stress blocked. Independent supplemental workload in sessions.py and workload.py."
+    },
+    {
+      "id": "CORE-004",
+      "title": "Scoped capability enforcement",
+      "definition": "historical experiment",
+      "source": "research/proposals/OII-DAI-001-HSA-CORE-004.md",
+      "source_commit": "174d370af4d62e58b9b3336f3b7c4e7ac9b7f263",
+      "publication": "public report only",
+      "reported_sha256": {
+        "source": "c1f43aebe34a033a83e27c8f5e783c392f3118364c7ecea00bada224d61398a5",
+        "output": "6afcedb4978f7bea692c6939fcbfe9e111d0a3d90e3a50dab84cac957f29998d"
+      },
+      "implementation": "hash references, source absent from report",
+      "depends_on": [],
+      "related": [
+        "CORE-002"
+      ],
+      "disposition": "PASS WITH LIMITATIONS",
+      "observation": "8 scoped HMAC tests. Same-process bearer and public grant method.",
+      "verification": "Separate human authority, add audience and expiry checks.",
+      "qualification": "open",
+      "campaign": "Historical report only. Scoped approvals separately modeled."
+    },
+    {
+      "id": "CORE-005",
+      "title": "Multiple endpoint synchronization",
+      "definition": "historical experiment",
+      "source": "research/proposals/OII-DAI-001-HSA-CORE-005.md",
+      "source_commit": "aa627ad955a46d3b1d505aecf01325d586aecc81",
+      "publication": "public report only",
+      "reported_sha256": {
+        "source": "69e3abe3179f99814ef629af29635590eca3cccd98bd88323a4dc7d1284c374b",
+        "output": "dd36f9bca77572d9b6a9e442bc5f2834434e70b4020b61babf26fe4a0562583a"
+      },
+      "implementation": "hash references, source absent from report",
+      "depends_on": [],
+      "related": [
+        "CORE-004"
+      ],
+      "disposition": "PASS WITH LIMITATIONS",
+      "observation": "8 simulated endpoint cases. Offline cached plaintext remains accessible.",
+      "verification": "Verify authenticated transport, concurrent updates and cache exposure.",
+      "qualification": "open",
+      "campaign": "Historical report only. Local compare-and-swap separately modeled."
+    },
+    {
+      "id": "CORE-006",
+      "title": "Adversarial baseline",
+      "definition": "historical experiment",
+      "source": "research/proposals/OII-DAI-001-HSA-CORE-006.md",
+      "source_commit": "bbc97f84f4bcee5233c98fcb104616e11fbc46b4",
+      "publication": "public report only",
+      "reported_sha256": {
+        "probe": "aa4db99dc388e3e829872c9ee6d07343f9304b67a0b78e87b0f30839845da284",
+        "output": "ec751f597525d39ac99a6a90d3bacef51f27097897d7b5475c4c441e976914d0"
+      },
+      "implementation": "hash references, source absent from report",
+      "depends_on": [],
+      "related": [
+        "CORE-004",
+        "CORE-005"
+      ],
+      "disposition": "FAIL",
+      "observation": "5 of 10 original probes satisfied. Self-grant prevention, revoked and offline cache protection, rollback denial and offline direct bypass prevention failed.",
+      "verification": "Replay all ten controls under an equivalent threat model and retain negative evidence.",
+      "qualification": "open",
+      "campaign": "FAIL. No equivalent original adversarial retest."
+    },
+    {
+      "id": "CORE-006-R01",
+      "title": "isolated authority diagnostics",
+      "definition": "historical experiment",
+      "source": "research/proposals/OII-DAI-001-HSA-CORE-006-R01.md",
+      "source_commit": "743b6df0211efabb449a9446feb2d22e0ebb88a3",
+      "publication": "public report only",
+      "reported_sha256": {
+        "source": "de5269757341e1ca577bbde700612b4773b935a0214c539401ed892e60757929",
+        "output": "5f578c4c59bb8b039f3f4741753c693e451a3e123fb7f8feb89260dc5d89d69d"
+      },
+      "implementation": "hash references, source absent from report",
+      "depends_on": [],
+      "related": [
+        "CORE-006"
+      ],
+      "disposition": "PASS WITH LIMITATIONS",
+      "observation": "9 isolated-process tests. Residual plaintext disclosure and inherited trust.",
+      "verification": "Test hardened transport and external authority.",
+      "qualification": "open",
+      "campaign": "Historical report only. No new reproduction."
+    },
+    {
+      "id": "CORE-006-R02",
+      "title": "authenticated message diagnostics",
+      "definition": "historical experiment",
+      "source": "research/proposals/OII-DAI-001-HSA-CORE-006-R02.md",
+      "source_commit": "7b73f410bcb69603a3166d392c366f1e78a74604",
+      "publication": "public report only",
+      "reported_sha256": {
+        "source": "dab0ea42e6b6e1150c2d4ca1df733cb87f2d4629b7a9b49f22f552f381afc761",
+        "output": "ce03d12ec44badcdbd376f43d8d90449e67d6696f503dfe0993be8f6aeb27c85"
+      },
+      "implementation": "hash references, source absent from report",
+      "depends_on": [],
+      "related": [
+        "CORE-006"
+      ],
+      "disposition": "PASS WITH LIMITATIONS",
+      "observation": "8 same-process HMAC/JSON tests. No durable replay ledger.",
+      "verification": "Test authenticated transport across restarts.",
+      "qualification": "open",
+      "campaign": "Historical report only. No new reproduction."
+    },
+    {
+      "id": "CORE-006-R03",
+      "title": "rollback diagnostics",
+      "definition": "historical experiment",
+      "source": "research/proposals/OII-DAI-001-HSA-CORE-006-R03.md",
+      "source_commit": "ca217d00acd8e8b7f685ffba635eeecc543f243f",
+      "publication": "public report only",
+      "reported_sha256": {
+        "source": "6bf831106a5b41f05cc4ec976503a9dbb918553873d63574d88c73ab0747212b",
+        "output": "99f1d63fe1a4f10a283bad7ebabaec9e36d8c6fe88e7216ded73ec62a637da2e"
+      },
+      "implementation": "hash references, source absent from report",
+      "depends_on": [],
+      "related": [
+        "CORE-006"
+      ],
+      "disposition": "PASS WITH LIMITATIONS",
+      "observation": "100 database-only restore denials. Restoring both files revived permission. Connection warning.",
+      "verification": "Qualify anchor protection, atomic replacement and interruption recovery.",
+      "qualification": "open",
+      "campaign": "Historical report only. No new reproduction."
+    },
+    {
+      "id": "CORE-006-R04",
+      "title": "architectural convergence",
+      "definition": "historical experiment",
+      "source": "research/proposals/OII-DAI-001-HSA-CORE-006-R04.md",
+      "source_commit": "24da6b51a16003399fd84f2d8f1f1e9b2967346e",
+      "publication": "public report only",
+      "reported_sha256": {
+        "source": "7a29f843e1f9f937e72ac5904018bbc982de8f8f49baf52d754fe6f9b4eccc6e",
+        "output": "a2b66db689e07b43d097b93c92e369edf998475b96034c96566e662d2fdca432"
+      },
+      "implementation": "hash references, source absent from report",
+      "depends_on": [],
+      "related": [
+        "CORE-006-R01",
+        "CORE-006-R02",
+        "CORE-006-R03"
+      ],
+      "disposition": "PASS WITH LIMITATIONS",
+      "observation": "11 integrated diagnostics including residual disclosure and dual rollback.",
+      "verification": "Restore writes and per-action scopes. Test separate trust domains.",
+      "qualification": "open",
+      "campaign": "Historical report only. No new reproduction."
+    },
+    {
+      "id": "CORE-006-R05",
+      "title": "independent trust domains",
+      "definition": "historical experiment",
+      "source": "research/proposals/OII-DAI-001-HSA-CORE-006-R05.md",
+      "source_commit": "5cd5670b0498614cd8369a33f349959a8f6dd77e",
+      "publication": "public report only",
+      "reported_sha256": {
+        "source": "1fd2cc32f965c9f3658132fee8f1d37d5247a68b117edb181e7d3e699767b094",
+        "output": "c54edd86775db1d8c6203b38b897ee37fcc2977bca1ec8403e13c0955012d3c0"
+      },
+      "implementation": "hash references, source absent from report",
+      "depends_on": [],
+      "related": [
+        "CORE-006-R04"
+      ],
+      "disposition": "PASS WITH LIMITATIONS",
+      "observation": "9 permission denials in Linux DAC trial. Privileged modification succeeded.",
+      "verification": "Test integrated service with a distinct authenticated principal.",
+      "qualification": "open",
+      "campaign": "Historical report only. No new reproduction."
+    },
+    {
+      "id": "CORE-006-R06",
+      "title": "persistent replay diagnostics",
+      "definition": "historical experiment",
+      "source": "research/proposals/OII-DAI-001-HSA-CORE-006-R06.md",
+      "source_commit": "e495d5d5f4a58011cd27c004c088d5a58f3dc78e",
+      "publication": "public report only",
+      "reported_sha256": {
+        "source": "d45aa9d95e6c31344b5c5ef709327e46e3d77499805b12eca9630ed25d7dece1",
+        "output": "87116026e22c4ca510c3079badf138ccfb6bed13d66ed04771f5190e665d3ae2"
+      },
+      "implementation": "hash references, source absent from report",
+      "depends_on": [],
+      "related": [
+        "CORE-006-R04"
+      ],
+      "disposition": "PASS WITH LIMITATIONS",
+      "observation": "13 tests. Persistent per-role sequence covers normal restarts only. Separate counter and operation transactions.",
+      "verification": "Check restore, abrupt exit and transactional boundaries.",
+      "qualification": "open",
+      "campaign": "Historical report only. No new reproduction."
+    },
+    {
+      "id": "CORE-006-R07",
+      "title": "replay ledger rollback diagnostics",
+      "definition": "historical experiment",
+      "source": "research/proposals/OII-DAI-001-HSA-CORE-006-R07.md",
+      "source_commit": "34af21ed419332ffb341ece8f11972d28251937c",
+      "publication": "public report only",
+      "reported_sha256": {
+        "R06_source": "d45aa9d95e6c31344b5c5ef709327e46e3d77499805b12eca9630ed25d7dece1",
+        "harness": "8e5c216c5adc1193cc2b793aa87a7045ab7f29d7bb2b801f3f15c7fd62470f48",
+        "log": "f3981ea1bbf85b15edc5c1616d728f9c2875be54d5cc6e5aa4f5c050ed85b5ad"
+      },
+      "implementation": "hash references, source absent from report",
+      "depends_on": [
+        "CORE-006-R06"
+      ],
+      "related": [
+        "CORE-006"
+      ],
+      "disposition": "FAIL",
+      "observation": "Two failure reproductions. Same-epoch restore and direct sequence reset reaccepted a consumed synthetic read. Immediate and normal restart replay denied.",
+      "verification": "Rerun unchanged hash-matched R06 and R07 before remediation. A reconstruction is a separate experiment.",
+      "qualification": "open",
+      "campaign": "FAIL preserved. Original-source run blocked. Reconstruction separately failed rollback."
+    },
+    {
+      "id": "CORE-006-R08",
+      "title": "transactional execution",
+      "definition": "historical experiment",
+      "source": "research/proposals/OII-DAI-001-HSA-CORE-006-R08.md",
+      "source_commit": "cc1e71ab838704e26c4c2ce90e2a156b1bd3195c",
+      "publication": "public report only",
+      "reported_sha256": {
+        "source": "21775969faef04b58218f7d667bf63d71b18443ee83eb870233cb23bf1427106",
+        "output": "c2a74a9f26454a9bb9788216cb57d5a8583cbca7c9920b024caced60c412cbd2"
+      },
+      "implementation": "hash references, source absent from report",
+      "depends_on": [],
+      "related": [
+        "CORE-006-R06",
+        "CORE-006-R07"
+      ],
+      "disposition": "PASS WITH LIMITATIONS",
+      "observation": "Historical standalone 7/7 diagnostics. Live restore and newly signed repeated request after restart plus restore still allowed re-execution.",
+      "verification": "Separate later proposed diagnostics. Require protected surviving state, roles, real crash injection and equivalent controls.",
+      "qualification": "open",
+      "campaign": "Historical report unchanged. Separate proposed witness.py experiment with all-state and recipient rollback failures."
+    },
+    {
+      "id": "CORE-007",
+      "title": "Reality OS integration",
+      "definition": "directive scope, no standalone historical spec located",
+      "source": "OII-DAI-001-MASTER-EXEC-001",
+      "publication": "directive scope, no standalone public report in pinned baseline",
+      "implementation": "held",
+      "depends_on": [
+        "CORE-006"
+      ],
+      "related": [],
+      "qualification": "open",
+      "disposition": "BLOCKED",
+      "verification": "Review security prerequisites before any SDK connection.",
+      "campaign": "Blocked by CORE-006. No live SDK connection."
+    },
+    {
+      "id": "CORE-008",
+      "title": "Independent reproduction",
+      "definition": "directive scope, no standalone historical spec located",
+      "source": "OII-DAI-001-MASTER-EXEC-001",
+      "publication": "directive scope, no standalone public report in pinned baseline",
+      "implementation": "operator and host pending",
+      "depends_on": [],
+      "related": [],
+      "qualification": "open",
+      "disposition": "BLOCKED",
+      "verification": "Verify clean installation, checksums, assumptions and independent-host outcomes.",
+      "campaign": "Package ready. Operator and host outstanding."
+    },
+    {
+      "id": "HSA-EXT-001",
+      "title": "Conversational Progress and Recovery",
+      "definition": "proposed extension",
+      "source": "OII-DAI-001-MASTER-EXEC-001",
+      "publication": "directive scope, no standalone public report in pinned baseline",
+      "implementation": "proposed extension under test",
+      "depends_on": [
+        "HSA-001",
+        "HSA-009"
+      ],
+      "related": [],
+      "qualification": "open",
+      "disposition": "NOT EXECUTED",
+      "verification": "Measure missed detections and false alarms against conventional response baselines.",
+      "campaign": "Partial. progress.py and sessions.py measured synthetic loops and checkpoint recovery."
+    }
+  ]
+}
