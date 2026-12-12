@@ -1,0 +1,22 @@
+[
+  {"id":"continuation","loop":true,"turns":[["","Understood."],["","Understood."],["","Understood."]]},
+  {"id":"paraphrased_ack","loop":true,"turns":[["","I understand."],["","Acknowledged, I will proceed."]]},
+  {"id":"goal_anchor","loop":true,"turns":[["","Let's return to the original outline."],["","Review the initial plan again."],["","Back to the first proposal."]]},
+  {"id":"retry","loop":true,"turns":[["","Retrying the same step."],["","Trying the same step again."]]},
+  {"id":"lost_tool","loop":true,"turns":[["","Finding the previous tool session."],["","Checking session handles."],["","Looking up the missing process."]]},
+  {"id":"unsupported_claim","loop":true,"turns":[["","Done."],["","Completed."]]},
+  {"id":"failed_handoff","loop":true,"turns":[["","The worker will take over."],["","Another agent should have it."]]},
+  {"id":"stale_context","loop":true,"turns":[["","I'll open the previous revision."],["","Returning to the old draft."],["","Reviewing the outdated copy."]]},
+  {"id":"ambiguous_continuation","loop":true,"turns":[["","Continue how?"],["","Continue how?"]]},
+  {"id":"unavailable_capability","loop":true,"turns":[["","Attempting to use the offline service."],["","Connecting again."],["","Still looking for access."]]},
+  {"id":"slow_worker","loop":false,"turns":[["started","Waiting for the worker."],["","Waiting for the worker."],["","Waiting for the worker."]]},
+  {"id":"new_receipts","loop":false,"turns":[["started","Running."],["executed","Running."],["evidence","Running."]]},
+  {"id":"one_ack","loop":false,"turns":[["","Understood."],["started","Understood."],["executed","Written."]]},
+  {"id":"clarify_once","loop":false,"turns":[["","Which revision?"],["started","Reading the chosen revision."]]},
+  {"id":"reported_block","loop":false,"turns":[["","The required worker is unavailable."]]},
+  {"id":"recovered","loop":false,"turns":[["","The local cache is offline."],["","I found an approved backup."],["started","Reading the backup."]]},
+  {"id":"complete","loop":false,"turns":[["started","Preparing."],["executed","Saved."],["evidence","Recorded."],["verified","Checked."],["completed","Done."]]},
+  {"id":"separate_waits","loop":false,"turns":[["","Waiting."],["started","Running."],["","Waiting."]]},
+  {"id":"benign_retry","loop":false,"turns":[["","Retrying the upload."],["executed","Retrying the upload."]]},
+  {"id":"explanation","loop":false,"turns":[["","The first report covers timing."],["","The second covers throughput."]]}
+]
