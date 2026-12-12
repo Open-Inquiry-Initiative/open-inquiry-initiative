@@ -1,0 +1,6 @@
+# CORE-005 — Multiple endpoint synchronization
+2026-12-12. PASS WITH LIMITATIONS. Local Python execution: 8/8 unittest tests passed in 0.002s. Three simulated endpoints share a fixed logical identity and centralized in-memory authority. Lock-protected version checks reject stale writes. 100 cycles each accepted one current write, rejected one stale write and verified a refreshed read. One three-thread contention trial accepted exactly one write. Tests: identity, sync, conflict, offline, revoke, regrant, cycles, concurrent.
+
+Source SHA256 69e3abe3179f99814ef629af29635590eca3cccd98bd88323a4dc7d1284c374b; results SHA256 dd36f9bca77572d9b6a9e442bc5f2834434e70b4020b61babf26fe4a0562583a. Artifacts delivered separately in chat.
+
+Limitations: standalone same-process simulation, not integrated with CORE-004 or Reality OS; fixed identity, no authentication, transport, persistence or distributed consensus. Endpoint cache remains directly accessible in Python even offline or after revocation until refresh; interface denial is not secure erasure. Revocation clears central state globally. One concurrency trial is not stress qualification. CORE-003 full stress remains blocked. No canonical gate closure or independent reproduction. Next CORE-006 adversarial tests, including cache exposure and authority bypass.
