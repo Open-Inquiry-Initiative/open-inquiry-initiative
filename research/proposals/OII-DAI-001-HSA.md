@@ -5,6 +5,8 @@ Date: 2026-12-12. Owner authorization: GO, including public GitHub publication. 
 Inspired by DeAndrè “J” Rvse's public TikTok commentary on Mitsuo Iso's The Orbital Children (2022), as supplied in transcript by the initiative owner. The commentary advocates personal embodied AI, mutual learning, threat detection and coexistence. Fiction and commentary are inspiration, not empirical evidence. Original post URL and full series not independently verified. No private correspondence is published; no affiliation or collaboration is implied.
 
 ## Architecture
+Owner-approved revision (2026-12-12): HSA is a joint GHOST–JARVIS initiative. GHOST is the primary human-facing persistent companion; JARVIS provides orchestration, HYDRA distributed compute, and Reality OS interchangeable virtual embodiment. Mobile, AR/VR and optional robotic interfaces are endpoints, not the identity itself. Independent verification remains separately governed from the companion, with explicit trust boundaries and no self-certification. Preserve HSA-001–012 and reconcile canonical identifiers before implementation. The conceptual convergence with The Orbital Children and Destiny-inspired companions is inspiration, not validation.
+
 Human-controlled goals and permissions; persistent, portable authorized context; interchangeable mobile, virtual and optional robotic interfaces; independent verification, isolation, revocation and audit. Functional cooperation does not establish AI consciousness or feelings. Cross-links: JARVIS, HYDRA, GHOST, Reality OS SDK, ACP, ELC, KDF, DRC, Two-Way Mirror. Integration is proposed, not demonstrated.
 
 ## Work packages
