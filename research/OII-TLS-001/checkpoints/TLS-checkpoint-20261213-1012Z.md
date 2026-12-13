@@ -1,0 +1,11 @@
+# OII-TLS-001 checkpoint 012
+Observation start 2026-12-13 10:12 UTC (02:12 PST). Event reported Dec 11 around 10:47 PST by police via KTVN; exact onset unknown. Simulation independent 24 hours.
+## Evidence
+- https://www.gov.nv.gov/press-releases/governor-lombardo-declares-state-of-emergency-in-elko-county-following-partial-collapse-of-carlin-tunnel/ — indexed Dec 12 primary declaration corroborates incident and structural damage, not current closure.
+- https://www.2news.com/news/local/both-directions-of-i-80-reopen-near-carlin-governor-lombardo-declares-state-of-emergency/article_1699c5fa-df15-427d-ac59-b6c267f8473b.html — Dec 12 17:30 PST NDOT-attributed partial connectivity restoration; no newer verified recovery milestone.
+- https://roadhazards.nv.gov/ rejected; https://www.nvroads.com/ and https://www.dot.nv.gov/ inaccessible.
+- https://www.elkocountynv.net/your_services_2/press_releases.php accessible; no fresh incident release identified in retrieved material.
+- https://forecast.weather.gov/product.php?issuedby=LKN&product=NPW&site=NWS — refreshed Dec 13 00:57 PST, advisory until 10:00 PST, apparent temperatures forecast -5 to -15 F. Not measured throughput impact.
+## Executed sensitivity
+Prior checkpoint 011 retrieved at aedc2e977cc781ee470830f420c2a43746256204. Instead of extending saturated constant-capacity horizon, use hypothetical temporary capacity reduction of 0.25 baseline units for first 12 of 24 hours. Initial backlog 25, constant demand, no cancellations. Exact quarter-unit arithmetic: for d in [3,4,5], c in [4,5,6], q=100; for t=0..23, cap=c-1 if t<12 else c; s=min(q+d,cap); n=q+d-s; assert n>=0 and q+d==s+n; q=n. Assert q==100+24*(d-c)+12. Results [[22,16,10],[28,22,16],[34,28,22]] demand-hours; 216 hourly compound checks and 9 endpoint checks passed. Each endpoint is 3 demand-hours above matched no-shock 24h control. Not a weather calibration or forecast.
+No prior predictions modified. Actual throughput, freight backlog, inventories and weather effects absent; TLS-H01 remains unvalidated. OII framework mappings conceptual only. No verified full recovery; continue observation. Strictly non-operational; no routing or operational details published.
