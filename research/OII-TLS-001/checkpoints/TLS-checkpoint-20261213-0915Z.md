@@ -1,0 +1,11 @@
+# OII-TLS-001 checkpoint 011
+Observation start 2026-12-13 09:15 UTC (01:15 PST). Event reported Dec 11 around 10:47 PST by police via KTVN; exact onset unknown. Simulation independent 120 hours.
+## Evidence
+- https://www.gov.nv.gov/press-releases/governor-lombardo-declares-state-of-emergency-in-elko-county-following-partial-collapse-of-carlin-tunnel/ — indexed Dec 12 primary declaration confirms incident; direct open failed. Closure language predates later reporting.
+- https://www.2news.com/news/local/both-directions-of-i-80-reopen-near-carlin-governor-lombardo-declares-state-of-emergency/article_1699c5fa-df15-427d-ac59-b6c267f8473b.html — Dec 12 17:30 PST NDOT-attributed partial restoration; no newer verified milestone.
+- https://roadhazards.nv.gov/ rejected; https://www.nvroads.com/ and https://www.dot.nv.gov/ inaccessible; NDOT search yielded unrelated historical documents.
+- https://www.elkocountynv.net/your_services_2/press_releases.php accessible, no fresh incident release identified.
+- https://forecast.weather.gov/product.php?format=ci&glossary=0&issuedby=LKN&product=NPW&site=GJT&version=1 — issued Dec 12 12:03 PST, advisory through Dec 13 10:00 PST, forecast apparent temperatures -5 to -15 F.
+## Executed sensitivity
+Exact integer quarter-units: for d of [3,4,5], c of [4,5,6], q=100; repeat 120 times s=min(q+d,c); n=q+d-s; assert n>=0 and q+d==s+n; q=n. Assert q==max(0,100+120*(d-c)). Results [[0,0,0],[25,0,0],[55,25,0]] normalized demand-hours; 1080 hourly compound checks and 9 endpoints passed. Initial backlog 25, constant demand/capacity, no cancellations. Six of nine clear, unchanged from 100h. Horizon selected as post-threshold control, not elapsed time.
+Prior checkpoint 010 retrieved at e5f73f6324d64aa0518040bc78ddbf1f03b0c4d2. No prior predictions modified. Connectivity does not establish freight normalization; cold is a possible stressor, not a measured capacity effect. Actual throughput, freight backlog, inventories and weather effects absent; no empirical calibration or TLS-H01 validation. Framework mappings conceptual only. No verified full recovery; continue observation. Strictly non-operational.
