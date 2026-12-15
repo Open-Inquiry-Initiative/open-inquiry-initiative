@@ -1,0 +1,6 @@
+# OII-MC-001 — Media Commons
+Authorized organization-wide, 2026-12-14. Prototype only; not deployed or independently validated.
+Canonical public catalogue: videos.json. Each public record requires id, title, summary, visibility: public, verified source links, rights review and evidence classification. Optional youtubeId (11 characters), series, publication date, transcript and links to public evidence. Never export private repository links or unpublished personal data. No invented videos.
+MC-001–012: site audit; directory; embeds; metadata; social directory; transcripts; evidence links; Explain Like I'm Curious; Living README; weekly roundup; Reality OS adapter; accessibility/privacy/independent validation.
+All seven repositories may produce reviewed publication records; publication-staging reviews them before public export. Reality OS should consume the same versioned catalogue through a read-only adapter, with offline fallback and explicit consent before external playback. No runtime implementation claimed.
+Acceptance: validate schema, duplicate IDs, public URLs and rights; browser keyboard and mobile tests; verify no third-party requests before consent; check unavailable video fallback; verify Pages source and deployment; independently reproduce. Main remains unchanged.
