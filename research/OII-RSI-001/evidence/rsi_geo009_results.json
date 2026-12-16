@@ -1,0 +1,826 @@
+{
+  "seed": 9009,
+  "heldout": {
+    "random": {
+      "correct": 11654,
+      "accepted": 9866,
+      "wrong_accepted": 29,
+      "selection_scores": 0,
+      "cpu": 0.0067770850000001825
+    },
+    "maximin": {
+      "correct": 11690,
+      "accepted": 9604,
+      "wrong_accepted": 49,
+      "selection_scores": 6144,
+      "cpu": 0.006703416999999767
+    },
+    "variance": {
+      "correct": 10222,
+      "accepted": 6568,
+      "wrong_accepted": 30,
+      "selection_scores": 6144,
+      "cpu": 0.006697654999999747
+    },
+    "posterior": {
+      "correct": 12156,
+      "accepted": 11719,
+      "wrong_accepted": 14,
+      "selection_scores": 25165824,
+      "cpu": 0.025984677999999706
+    }
+  },
+  "checks": [
+    {
+      "budget": 0,
+      "penalty": 1,
+      "chosen": "random",
+      "budget_pass": true,
+      "utility_delta": 0
+    },
+    {
+      "budget": 0,
+      "penalty": 4,
+      "chosen": "random",
+      "budget_pass": true,
+      "utility_delta": 0
+    },
+    {
+      "budget": 0,
+      "penalty": 20,
+      "chosen": "random",
+      "budget_pass": true,
+      "utility_delta": 0
+    },
+    {
+      "budget": 256,
+      "penalty": 1,
+      "chosen": "random",
+      "budget_pass": true,
+      "utility_delta": 0
+    },
+    {
+      "budget": 256,
+      "penalty": 4,
+      "chosen": "random",
+      "budget_pass": true,
+      "utility_delta": 0
+    },
+    {
+      "budget": 256,
+      "penalty": 20,
+      "chosen": "random",
+      "budget_pass": true,
+      "utility_delta": 0
+    },
+    {
+      "budget": 1048576,
+      "penalty": 1,
+      "chosen": "posterior",
+      "budget_pass": true,
+      "utility_delta": 1883
+    },
+    {
+      "budget": 1048576,
+      "penalty": 4,
+      "chosen": "posterior",
+      "budget_pass": true,
+      "utility_delta": 1928
+    },
+    {
+      "budget": 1048576,
+      "penalty": 20,
+      "chosen": "posterior",
+      "budget_pass": true,
+      "utility_delta": 2168
+    }
+  ],
+  "gates": {
+    "all_budgets": true,
+    "nonnegative_utility": true,
+    "posterior_fewer_wrong_accepted": true
+  },
+  "rows": [
+    {
+      "random": {
+        "correct": 472,
+        "accepted": 364,
+        "wrong_accepted": 1,
+        "selection_scores": 0,
+        "cpu": 0.0011548250000000815
+      },
+      "maximin": {
+        "correct": 471,
+        "accepted": 282,
+        "wrong_accepted": 1,
+        "selection_scores": 256,
+        "cpu": 0.00046065399999994927
+      },
+      "variance": {
+        "correct": 440,
+        "accepted": 258,
+        "wrong_accepted": 1,
+        "selection_scores": 256,
+        "cpu": 0.0005138729999999425
+      },
+      "posterior": {
+        "correct": 501,
+        "accepted": 477,
+        "wrong_accepted": 3,
+        "selection_scores": 1048576,
+        "cpu": 0.0026998189999999367
+      }
+    },
+    {
+      "random": {
+        "correct": 437,
+        "accepted": 272,
+        "wrong_accepted": 2,
+        "selection_scores": 0,
+        "cpu": 0.00023440800000007478
+      },
+      "maximin": {
+        "correct": 493,
+        "accepted": 440,
+        "wrong_accepted": 2,
+        "selection_scores": 256,
+        "cpu": 0.00028689599999998094
+      },
+      "variance": {
+        "correct": 328,
+        "accepted": 129,
+        "wrong_accepted": 0,
+        "selection_scores": 256,
+        "cpu": 0.00034288899999990186
+      },
+      "posterior": {
+        "correct": 495,
+        "accepted": 447,
+        "wrong_accepted": 2,
+        "selection_scores": 1048576,
+        "cpu": 0.0009382529999999445
+      }
+    },
+    {
+      "random": {
+        "correct": 446,
+        "accepted": 308,
+        "wrong_accepted": 3,
+        "selection_scores": 0,
+        "cpu": 0.0002230320000000674
+      },
+      "maximin": {
+        "correct": 465,
+        "accepted": 330,
+        "wrong_accepted": 5,
+        "selection_scores": 256,
+        "cpu": 0.0002460859999999787
+      },
+      "variance": {
+        "correct": 378,
+        "accepted": 200,
+        "wrong_accepted": 1,
+        "selection_scores": 256,
+        "cpu": 0.000382797999999962
+      },
+      "posterior": {
+        "correct": 486,
+        "accepted": 423,
+        "wrong_accepted": 1,
+        "selection_scores": 1048576,
+        "cpu": 0.0010900280000000206
+      }
+    },
+    {
+      "random": {
+        "correct": 507,
+        "accepted": 502,
+        "wrong_accepted": 1,
+        "selection_scores": 0,
+        "cpu": 0.0003526539999999523
+      },
+      "maximin": {
+        "correct": 503,
+        "accepted": 469,
+        "wrong_accepted": 1,
+        "selection_scores": 256,
+        "cpu": 0.0002976619999999208
+      },
+      "variance": {
+        "correct": 391,
+        "accepted": 203,
+        "wrong_accepted": 1,
+        "selection_scores": 256,
+        "cpu": 0.0002452140000001046
+      },
+      "posterior": {
+        "correct": 512,
+        "accepted": 512,
+        "wrong_accepted": 0,
+        "selection_scores": 1048576,
+        "cpu": 0.001099843999999961
+      }
+    },
+    {
+      "random": {
+        "correct": 497,
+        "accepted": 420,
+        "wrong_accepted": 2,
+        "selection_scores": 0,
+        "cpu": 0.00022587600000001373
+      },
+      "maximin": {
+        "correct": 506,
+        "accepted": 484,
+        "wrong_accepted": 1,
+        "selection_scores": 256,
+        "cpu": 0.00027495899999996354
+      },
+      "variance": {
+        "correct": 482,
+        "accepted": 367,
+        "wrong_accepted": 3,
+        "selection_scores": 256,
+        "cpu": 0.000308018000000021
+      },
+      "posterior": {
+        "correct": 509,
+        "accepted": 492,
+        "wrong_accepted": 1,
+        "selection_scores": 1048576,
+        "cpu": 0.0010182530000000245
+      }
+    },
+    {
+      "random": {
+        "correct": 487,
+        "accepted": 405,
+        "wrong_accepted": 3,
+        "selection_scores": 0,
+        "cpu": 0.00022109900000000238
+      },
+      "maximin": {
+        "correct": 455,
+        "accepted": 245,
+        "wrong_accepted": 0,
+        "selection_scores": 256,
+        "cpu": 0.0003804149999999673
+      },
+      "variance": {
+        "correct": 368,
+        "accepted": 119,
+        "wrong_accepted": 4,
+        "selection_scores": 256,
+        "cpu": 0.0002484689999999734
+      },
+      "posterior": {
+        "correct": 507,
+        "accepted": 502,
+        "wrong_accepted": 2,
+        "selection_scores": 1048576,
+        "cpu": 0.0010438900000000473
+      }
+    },
+    {
+      "random": {
+        "correct": 487,
+        "accepted": 442,
+        "wrong_accepted": 1,
+        "selection_scores": 0,
+        "cpu": 0.00022351099999995405
+      },
+      "maximin": {
+        "correct": 504,
+        "accepted": 453,
+        "wrong_accepted": 1,
+        "selection_scores": 256,
+        "cpu": 0.0003073059999999517
+      },
+      "variance": {
+        "correct": 448,
+        "accepted": 255,
+        "wrong_accepted": 1,
+        "selection_scores": 256,
+        "cpu": 0.00025371699999998665
+      },
+      "posterior": {
+        "correct": 511,
+        "accepted": 503,
+        "wrong_accepted": 0,
+        "selection_scores": 1048576,
+        "cpu": 0.0010645409999999744
+      }
+    },
+    {
+      "random": {
+        "correct": 473,
+        "accepted": 352,
+        "wrong_accepted": 1,
+        "selection_scores": 0,
+        "cpu": 0.0002216689999999799
+      },
+      "maximin": {
+        "correct": 483,
+        "accepted": 408,
+        "wrong_accepted": 1,
+        "selection_scores": 256,
+        "cpu": 0.00026673600000004516
+      },
+      "variance": {
+        "correct": 366,
+        "accepted": 192,
+        "wrong_accepted": 1,
+        "selection_scores": 256,
+        "cpu": 0.0002557400000000598
+      },
+      "posterior": {
+        "correct": 510,
+        "accepted": 487,
+        "wrong_accepted": 0,
+        "selection_scores": 1048576,
+        "cpu": 0.0008999160000000561
+      }
+    },
+    {
+      "random": {
+        "correct": 506,
+        "accepted": 480,
+        "wrong_accepted": 1,
+        "selection_scores": 0,
+        "cpu": 0.00021809400000005752
+      },
+      "maximin": {
+        "correct": 505,
+        "accepted": 470,
+        "wrong_accepted": 3,
+        "selection_scores": 256,
+        "cpu": 0.0002457240000000027
+      },
+      "variance": {
+        "correct": 395,
+        "accepted": 201,
+        "wrong_accepted": 1,
+        "selection_scores": 256,
+        "cpu": 0.0002730950000000565
+      },
+      "posterior": {
+        "correct": 510,
+        "accepted": 507,
+        "wrong_accepted": 1,
+        "selection_scores": 1048576,
+        "cpu": 0.000920726999999899
+      }
+    },
+    {
+      "random": {
+        "correct": 466,
+        "accepted": 322,
+        "wrong_accepted": 2,
+        "selection_scores": 0,
+        "cpu": 0.00022651600000000993
+      },
+      "maximin": {
+        "correct": 452,
+        "accepted": 251,
+        "wrong_accepted": 4,
+        "selection_scores": 256,
+        "cpu": 0.00024402300000003763
+      },
+      "variance": {
+        "correct": 381,
+        "accepted": 243,
+        "wrong_accepted": 0,
+        "selection_scores": 256,
+        "cpu": 0.00024299999999999322
+      },
+      "posterior": {
+        "correct": 512,
+        "accepted": 506,
+        "wrong_accepted": 0,
+        "selection_scores": 1048576,
+        "cpu": 0.0009431699999999932
+      }
+    },
+    {
+      "random": {
+        "correct": 427,
+        "accepted": 206,
+        "wrong_accepted": 1,
+        "selection_scores": 0,
+        "cpu": 0.00031311499999997494
+      },
+      "maximin": {
+        "correct": 450,
+        "accepted": 223,
+        "wrong_accepted": 4,
+        "selection_scores": 256,
+        "cpu": 0.0002632609999999591
+      },
+      "variance": {
+        "correct": 401,
+        "accepted": 209,
+        "wrong_accepted": 1,
+        "selection_scores": 256,
+        "cpu": 0.00024543499999996055
+      },
+      "posterior": {
+        "correct": 478,
+        "accepted": 334,
+        "wrong_accepted": 2,
+        "selection_scores": 1048576,
+        "cpu": 0.00123843899999998
+      }
+    },
+    {
+      "random": {
+        "correct": 499,
+        "accepted": 449,
+        "wrong_accepted": 1,
+        "selection_scores": 0,
+        "cpu": 0.00023270500000005523
+      },
+      "maximin": {
+        "correct": 482,
+        "accepted": 402,
+        "wrong_accepted": 2,
+        "selection_scores": 256,
+        "cpu": 0.0002503120000000303
+      },
+      "variance": {
+        "correct": 425,
+        "accepted": 256,
+        "wrong_accepted": 0,
+        "selection_scores": 256,
+        "cpu": 0.00024345100000000564
+      },
+      "posterior": {
+        "correct": 512,
+        "accepted": 512,
+        "wrong_accepted": 0,
+        "selection_scores": 1048576,
+        "cpu": 0.0009246430000000583
+      }
+    },
+    {
+      "random": {
+        "correct": 509,
+        "accepted": 498,
+        "wrong_accepted": 0,
+        "selection_scores": 0,
+        "cpu": 0.00024040699999994253
+      },
+      "maximin": {
+        "correct": 512,
+        "accepted": 511,
+        "wrong_accepted": 0,
+        "selection_scores": 256,
+        "cpu": 0.00024123799999997697
+      },
+      "variance": {
+        "correct": 512,
+        "accepted": 511,
+        "wrong_accepted": 0,
+        "selection_scores": 256,
+        "cpu": 0.00023380699999997478
+      },
+      "posterior": {
+        "correct": 512,
+        "accepted": 512,
+        "wrong_accepted": 0,
+        "selection_scores": 1048576,
+        "cpu": 0.0008951900000000457
+      }
+    },
+    {
+      "random": {
+        "correct": 510,
+        "accepted": 491,
+        "wrong_accepted": 0,
+        "selection_scores": 0,
+        "cpu": 0.00025424699999998523
+      },
+      "maximin": {
+        "correct": 512,
+        "accepted": 512,
+        "wrong_accepted": 0,
+        "selection_scores": 256,
+        "cpu": 0.00026419299999991264
+      },
+      "variance": {
+        "correct": 511,
+        "accepted": 510,
+        "wrong_accepted": 0,
+        "selection_scores": 256,
+        "cpu": 0.00023660100000000295
+      },
+      "posterior": {
+        "correct": 512,
+        "accepted": 512,
+        "wrong_accepted": 0,
+        "selection_scores": 1048576,
+        "cpu": 0.0009365900000000149
+      }
+    },
+    {
+      "random": {
+        "correct": 504,
+        "accepted": 496,
+        "wrong_accepted": 2,
+        "selection_scores": 0,
+        "cpu": 0.0002170830000000068
+      },
+      "maximin": {
+        "correct": 498,
+        "accepted": 480,
+        "wrong_accepted": 1,
+        "selection_scores": 256,
+        "cpu": 0.00023947599999996072
+      },
+      "variance": {
+        "correct": 475,
+        "accepted": 367,
+        "wrong_accepted": 7,
+        "selection_scores": 256,
+        "cpu": 0.00026215900000003955
+      },
+      "posterior": {
+        "correct": 512,
+        "accepted": 512,
+        "wrong_accepted": 0,
+        "selection_scores": 1048576,
+        "cpu": 0.001209135999999944
+      }
+    },
+    {
+      "random": {
+        "correct": 444,
+        "accepted": 266,
+        "wrong_accepted": 0,
+        "selection_scores": 0,
+        "cpu": 0.00028655599999993786
+      },
+      "maximin": {
+        "correct": 488,
+        "accepted": 426,
+        "wrong_accepted": 2,
+        "selection_scores": 256,
+        "cpu": 0.00028639500000005036
+      },
+      "variance": {
+        "correct": 464,
+        "accepted": 351,
+        "wrong_accepted": 2,
+        "selection_scores": 256,
+        "cpu": 0.0002481690000000203
+      },
+      "posterior": {
+        "correct": 484,
+        "accepted": 417,
+        "wrong_accepted": 2,
+        "selection_scores": 1048576,
+        "cpu": 0.0009134969999999853
+      }
+    },
+    {
+      "random": {
+        "correct": 503,
+        "accepted": 460,
+        "wrong_accepted": 2,
+        "selection_scores": 0,
+        "cpu": 0.0002212689999999684
+      },
+      "maximin": {
+        "correct": 487,
+        "accepted": 404,
+        "wrong_accepted": 2,
+        "selection_scores": 256,
+        "cpu": 0.0002427710000000305
+      },
+      "variance": {
+        "correct": 435,
+        "accepted": 257,
+        "wrong_accepted": 0,
+        "selection_scores": 256,
+        "cpu": 0.00025847400000000853
+      },
+      "posterior": {
+        "correct": 512,
+        "accepted": 511,
+        "wrong_accepted": 0,
+        "selection_scores": 1048576,
+        "cpu": 0.0008978330000000145
+      }
+    },
+    {
+      "random": {
+        "correct": 511,
+        "accepted": 500,
+        "wrong_accepted": 0,
+        "selection_scores": 0,
+        "cpu": 0.0002275080000000429
+      },
+      "maximin": {
+        "correct": 468,
+        "accepted": 310,
+        "wrong_accepted": 6,
+        "selection_scores": 256,
+        "cpu": 0.00031548900000000213
+      },
+      "variance": {
+        "correct": 439,
+        "accepted": 259,
+        "wrong_accepted": 0,
+        "selection_scores": 256,
+        "cpu": 0.0002733959999999813
+      },
+      "posterior": {
+        "correct": 512,
+        "accepted": 512,
+        "wrong_accepted": 0,
+        "selection_scores": 1048576,
+        "cpu": 0.0009751279999999918
+      }
+    },
+    {
+      "random": {
+        "correct": 491,
+        "accepted": 440,
+        "wrong_accepted": 2,
+        "selection_scores": 0,
+        "cpu": 0.0003004260000000203
+      },
+      "maximin": {
+        "correct": 503,
+        "accepted": 470,
+        "wrong_accepted": 2,
+        "selection_scores": 256,
+        "cpu": 0.0002470869999999792
+      },
+      "variance": {
+        "correct": 388,
+        "accepted": 255,
+        "wrong_accepted": 0,
+        "selection_scores": 256,
+        "cpu": 0.00023940599999994205
+      },
+      "posterior": {
+        "correct": 512,
+        "accepted": 511,
+        "wrong_accepted": 0,
+        "selection_scores": 1048576,
+        "cpu": 0.0009575919999998961
+      }
+    },
+    {
+      "random": {
+        "correct": 491,
+        "accepted": 433,
+        "wrong_accepted": 2,
+        "selection_scores": 0,
+        "cpu": 0.00026834900000005657
+      },
+      "maximin": {
+        "correct": 500,
+        "accepted": 439,
+        "wrong_accepted": 2,
+        "selection_scores": 256,
+        "cpu": 0.00024325200000008262
+      },
+      "variance": {
+        "correct": 500,
+        "accepted": 439,
+        "wrong_accepted": 2,
+        "selection_scores": 256,
+        "cpu": 0.00035557799999996753
+      },
+      "posterior": {
+        "correct": 512,
+        "accepted": 512,
+        "wrong_accepted": 0,
+        "selection_scores": 1048576,
+        "cpu": 0.000986985999999912
+      }
+    },
+    {
+      "random": {
+        "correct": 497,
+        "accepted": 444,
+        "wrong_accepted": 2,
+        "selection_scores": 0,
+        "cpu": 0.0002473769999999931
+      },
+      "maximin": {
+        "correct": 512,
+        "accepted": 494,
+        "wrong_accepted": 0,
+        "selection_scores": 256,
+        "cpu": 0.00024409199999997355
+      },
+      "variance": {
+        "correct": 394,
+        "accepted": 256,
+        "wrong_accepted": 0,
+        "selection_scores": 256,
+        "cpu": 0.0002388349999999928
+      },
+      "posterior": {
+        "correct": 512,
+        "accepted": 506,
+        "wrong_accepted": 0,
+        "selection_scores": 1048576,
+        "cpu": 0.00092408300000002
+      }
+    },
+    {
+      "random": {
+        "correct": 491,
+        "accepted": 427,
+        "wrong_accepted": 0,
+        "selection_scores": 0,
+        "cpu": 0.0002181740000000154
+      },
+      "maximin": {
+        "correct": 486,
+        "accepted": 425,
+        "wrong_accepted": 4,
+        "selection_scores": 256,
+        "cpu": 0.000268228000000037
+      },
+      "variance": {
+        "correct": 465,
+        "accepted": 337,
+        "wrong_accepted": 5,
+        "selection_scores": 256,
+        "cpu": 0.000237121999999923
+      },
+      "posterior": {
+        "correct": 510,
+        "accepted": 509,
+        "wrong_accepted": 0,
+        "selection_scores": 1048576,
+        "cpu": 0.001297656999999952
+      }
+    },
+    {
+      "random": {
+        "correct": 504,
+        "accepted": 449,
+        "wrong_accepted": 0,
+        "selection_scores": 0,
+        "cpu": 0.00022285099999996838
+      },
+      "maximin": {
+        "correct": 463,
+        "accepted": 263,
+        "wrong_accepted": 2,
+        "selection_scores": 256,
+        "cpu": 0.00027663099999997165
+      },
+      "variance": {
+        "correct": 452,
+        "accepted": 253,
+        "wrong_accepted": 0,
+        "selection_scores": 256,
+        "cpu": 0.00024172899999996833
+      },
+      "posterior": {
+        "correct": 512,
+        "accepted": 511,
+        "wrong_accepted": 0,
+        "selection_scores": 1048576,
+        "cpu": 0.0010879360000000116
+      }
+    },
+    {
+      "random": {
+        "correct": 495,
+        "accepted": 440,
+        "wrong_accepted": 0,
+        "selection_scores": 0,
+        "cpu": 0.00022533400000002146
+      },
+      "maximin": {
+        "correct": 492,
+        "accepted": 413,
+        "wrong_accepted": 3,
+        "selection_scores": 256,
+        "cpu": 0.0003105310000000028
+      },
+      "variance": {
+        "correct": 384,
+        "accepted": 141,
+        "wrong_accepted": 0,
+        "selection_scores": 256,
+        "cpu": 0.0003166799999999581
+      },
+      "posterior": {
+        "correct": 511,
+        "accepted": 492,
+        "wrong_accepted": 0,
+        "selection_scores": 1048576,
+        "cpu": 0.001021527000000022
+      }
+    }
+  ],
+  "cpu": 0.05006937300000003
+}
