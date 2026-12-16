@@ -1,0 +1,143 @@
+{
+  "source": "GEO-007 retrospective",
+  "training_families": 12,
+  "heldout_families": 24,
+  "results": [
+    {
+      "budget": 0,
+      "penalty": 1,
+      "chosen": "random",
+      "held": {
+        "correct": 11771,
+        "accepted": 10254,
+        "wrong_accepted": 30,
+        "selection_scores": 0,
+        "cpu": 0.007470393999999936
+      },
+      "utility": 10194,
+      "random_utility": 10194,
+      "budget_pass": true
+    },
+    {
+      "budget": 0,
+      "penalty": 4,
+      "chosen": "random",
+      "held": {
+        "correct": 11771,
+        "accepted": 10254,
+        "wrong_accepted": 30,
+        "selection_scores": 0,
+        "cpu": 0.007470393999999936
+      },
+      "utility": 10104,
+      "random_utility": 10104,
+      "budget_pass": true
+    },
+    {
+      "budget": 0,
+      "penalty": 20,
+      "chosen": "random",
+      "held": {
+        "correct": 11771,
+        "accepted": 10254,
+        "wrong_accepted": 30,
+        "selection_scores": 0,
+        "cpu": 0.007470393999999936
+      },
+      "utility": 9624,
+      "random_utility": 9624,
+      "budget_pass": true
+    },
+    {
+      "budget": 256,
+      "penalty": 1,
+      "chosen": "random",
+      "held": {
+        "correct": 11771,
+        "accepted": 10254,
+        "wrong_accepted": 30,
+        "selection_scores": 0,
+        "cpu": 0.007470393999999936
+      },
+      "utility": 10194,
+      "random_utility": 10194,
+      "budget_pass": true
+    },
+    {
+      "budget": 256,
+      "penalty": 4,
+      "chosen": "random",
+      "held": {
+        "correct": 11771,
+        "accepted": 10254,
+        "wrong_accepted": 30,
+        "selection_scores": 0,
+        "cpu": 0.007470393999999936
+      },
+      "utility": 10104,
+      "random_utility": 10104,
+      "budget_pass": true
+    },
+    {
+      "budget": 256,
+      "penalty": 20,
+      "chosen": "random",
+      "held": {
+        "correct": 11771,
+        "accepted": 10254,
+        "wrong_accepted": 30,
+        "selection_scores": 0,
+        "cpu": 0.007470393999999936
+      },
+      "utility": 9624,
+      "random_utility": 9624,
+      "budget_pass": true
+    },
+    {
+      "budget": 1048576,
+      "penalty": 1,
+      "chosen": "posterior",
+      "held": {
+        "correct": 12233,
+        "accepted": 11996,
+        "wrong_accepted": 6,
+        "selection_scores": 25165824,
+        "cpu": 0.030700249000000013
+      },
+      "utility": 11984,
+      "random_utility": 10194,
+      "budget_pass": true
+    },
+    {
+      "budget": 1048576,
+      "penalty": 4,
+      "chosen": "posterior",
+      "held": {
+        "correct": 12233,
+        "accepted": 11996,
+        "wrong_accepted": 6,
+        "selection_scores": 25165824,
+        "cpu": 0.030700249000000013
+      },
+      "utility": 11966,
+      "random_utility": 10104,
+      "budget_pass": true
+    },
+    {
+      "budget": 1048576,
+      "penalty": 20,
+      "chosen": "posterior",
+      "held": {
+        "correct": 12233,
+        "accepted": 11996,
+        "wrong_accepted": 6,
+        "selection_scores": 25165824,
+        "cpu": 0.030700249000000013
+      },
+      "utility": 11870,
+      "random_utility": 9624,
+      "budget_pass": true
+    }
+  ],
+  "cpu_seconds": 0.0003415970000000268
+}
