@@ -1,0 +1,331 @@
+{
+  "trials_per_condition": 16384,
+  "budget": 8,
+  "selection_evaluations_per_family": 512,
+  "rows": [
+    {
+      "family": "anisotropic",
+      "noise": 0.05,
+      "mode": "random",
+      "angle_deg": 0.0,
+      "selection_cpu_seconds": 0.0005307390000000023,
+      "correct": [
+        13712,
+        15617,
+        16155,
+        16315,
+        16365,
+        16376,
+        16380,
+        16383
+      ],
+      "cpu_seconds": 0.019406118000000028
+    },
+    {
+      "family": "anisotropic",
+      "noise": 0.05,
+      "mode": "diagonal",
+      "angle_deg": 0.0,
+      "selection_cpu_seconds": 0.0005307390000000023,
+      "correct": [
+        4128,
+        4085,
+        4126,
+        4123,
+        4108,
+        4130,
+        4141,
+        4113
+      ],
+      "cpu_seconds": 0.014702122999999956
+    },
+    {
+      "family": "anisotropic",
+      "noise": 0.05,
+      "mode": "selected",
+      "angle_deg": 0.0,
+      "selection_cpu_seconds": 0.0005307390000000023,
+      "correct": [
+        16151,
+        16374,
+        16382,
+        16384,
+        16384,
+        16384,
+        16384,
+        16384
+      ],
+      "cpu_seconds": 0.01478007800000003
+    },
+    {
+      "family": "anisotropic",
+      "noise": 0.15,
+      "mode": "random",
+      "angle_deg": 0.0,
+      "selection_cpu_seconds": 0.0005307390000000023,
+      "correct": [
+        9105,
+        11266,
+        12580,
+        13514,
+        14166,
+        14636,
+        14992,
+        15295
+      ],
+      "cpu_seconds": 0.016246425999999925
+    },
+    {
+      "family": "anisotropic",
+      "noise": 0.15,
+      "mode": "diagonal",
+      "angle_deg": 0.0,
+      "selection_cpu_seconds": 0.0005307390000000023,
+      "correct": [
+        4128,
+        4108,
+        4119,
+        4106,
+        4122,
+        4150,
+        4161,
+        4127
+      ],
+      "cpu_seconds": 0.01606335399999992
+    },
+    {
+      "family": "anisotropic",
+      "noise": 0.15,
+      "mode": "selected",
+      "angle_deg": 0.0,
+      "selection_cpu_seconds": 0.0005307390000000023,
+      "correct": [
+        11776,
+        13732,
+        14684,
+        15258,
+        15553,
+        15806,
+        15977,
+        16064
+      ],
+      "cpu_seconds": 0.014872726000000114
+    },
+    {
+      "family": "angular",
+      "noise": 0.05,
+      "mode": "random",
+      "angle_deg": 14.881889763779528,
+      "selection_cpu_seconds": 0.0001807790000001308,
+      "correct": [
+        12405,
+        15084,
+        15930,
+        16205,
+        16322,
+        16360,
+        16372,
+        16378
+      ],
+      "cpu_seconds": 0.023731640999999914
+    },
+    {
+      "family": "angular",
+      "noise": 0.05,
+      "mode": "diagonal",
+      "angle_deg": 14.881889763779528,
+      "selection_cpu_seconds": 0.0001807790000001308,
+      "correct": [
+        11220,
+        12484,
+        13265,
+        13783,
+        14111,
+        14439,
+        14674,
+        14861
+      ],
+      "cpu_seconds": 0.01965641000000007
+    },
+    {
+      "family": "angular",
+      "noise": 0.05,
+      "mode": "selected",
+      "angle_deg": 14.881889763779528,
+      "selection_cpu_seconds": 0.0001807790000001308,
+      "correct": [
+        15224,
+        16154,
+        16332,
+        16368,
+        16383,
+        16383,
+        16384,
+        16384
+      ],
+      "cpu_seconds": 0.02235276400000008
+    },
+    {
+      "family": "angular",
+      "noise": 0.15,
+      "mode": "random",
+      "angle_deg": 14.881889763779528,
+      "selection_cpu_seconds": 0.0001807790000001308,
+      "correct": [
+        7881,
+        9848,
+        11098,
+        12073,
+        12755,
+        13297,
+        13768,
+        14127
+      ],
+      "cpu_seconds": 0.024211784999999875
+    },
+    {
+      "family": "angular",
+      "noise": 0.15,
+      "mode": "diagonal",
+      "angle_deg": 14.881889763779528,
+      "selection_cpu_seconds": 0.0001807790000001308,
+      "correct": [
+        7153,
+        8203,
+        9037,
+        9625,
+        10028,
+        10339,
+        10626,
+        10935
+      ],
+      "cpu_seconds": 0.020570487999999942
+    },
+    {
+      "family": "angular",
+      "noise": 0.15,
+      "mode": "selected",
+      "angle_deg": 14.881889763779528,
+      "selection_cpu_seconds": 0.0001807790000001308,
+      "correct": [
+        9423,
+        11208,
+        12394,
+        13210,
+        13792,
+        14337,
+        14697,
+        15020
+      ],
+      "cpu_seconds": 0.018755772000000004
+    },
+    {
+      "family": "fourfold",
+      "noise": 0.05,
+      "mode": "random",
+      "angle_deg": 22.677165354330707,
+      "selection_cpu_seconds": 0.00011443999999993792,
+      "correct": [
+        12919,
+        15097,
+        15877,
+        16166,
+        16294,
+        16346,
+        16369,
+        16380
+      ],
+      "cpu_seconds": 0.023277818000000172
+    },
+    {
+      "family": "fourfold",
+      "noise": 0.05,
+      "mode": "diagonal",
+      "angle_deg": 22.677165354330707,
+      "selection_cpu_seconds": 0.00011443999999993792,
+      "correct": [
+        4096,
+        4096,
+        4096,
+        4096,
+        4096,
+        4096,
+        4096,
+        4096
+      ],
+      "cpu_seconds": 0.01975979299999997
+    },
+    {
+      "family": "fourfold",
+      "noise": 0.05,
+      "mode": "selected",
+      "angle_deg": 22.677165354330707,
+      "selection_cpu_seconds": 0.00011443999999993792,
+      "correct": [
+        15819,
+        16331,
+        16380,
+        16384,
+        16384,
+        16384,
+        16384,
+        16384
+      ],
+      "cpu_seconds": 0.018520922999999856
+    },
+    {
+      "family": "fourfold",
+      "noise": 0.15,
+      "mode": "random",
+      "angle_deg": 22.677165354330707,
+      "selection_cpu_seconds": 0.00011443999999993792,
+      "correct": [
+        8074,
+        9893,
+        11118,
+        11939,
+        12619,
+        13182,
+        13635,
+        14061
+      ],
+      "cpu_seconds": 0.021582420000000102
+    },
+    {
+      "family": "fourfold",
+      "noise": 0.15,
+      "mode": "diagonal",
+      "angle_deg": 22.677165354330707,
+      "selection_cpu_seconds": 0.00011443999999993792,
+      "correct": [
+        4096,
+        4096,
+        4096,
+        4096,
+        4096,
+        4096,
+        4096,
+        4096
+      ],
+      "cpu_seconds": 0.016633071
+    },
+    {
+      "family": "fourfold",
+      "noise": 0.15,
+      "mode": "selected",
+      "angle_deg": 22.677165354330707,
+      "selection_cpu_seconds": 0.00011443999999993792,
+      "correct": [
+        10218,
+        12171,
+        13398,
+        14151,
+        14663,
+        15111,
+        15396,
+        15639
+      ],
+      "cpu_seconds": 0.018044324999999972
+    }
+  ]
+}
