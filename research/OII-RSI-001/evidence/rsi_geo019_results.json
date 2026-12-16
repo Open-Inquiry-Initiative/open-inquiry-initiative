@@ -1,0 +1,328 @@
+{
+  "rows": [
+    {
+      "seed": 0,
+      "kind": "linear",
+      "baseline_accept": 253,
+      "expanded_accept": 253,
+      "correct_family": 253,
+      "wrong_accept": 0
+    },
+    {
+      "seed": 0,
+      "kind": "quadratic",
+      "baseline_accept": 0,
+      "expanded_accept": 256,
+      "correct_family": 256,
+      "wrong_accept": 0
+    },
+    {
+      "seed": 0,
+      "kind": "cubic",
+      "baseline_accept": 1,
+      "expanded_accept": 253,
+      "correct_family": 195,
+      "wrong_accept": 58
+    },
+    {
+      "seed": 0,
+      "kind": "sine",
+      "baseline_accept": 0,
+      "expanded_accept": 251,
+      "correct_family": 246,
+      "wrong_accept": 5
+    },
+    {
+      "seed": 0,
+      "kind": "outside",
+      "baseline_accept": 0,
+      "expanded_accept": 0,
+      "correct_family": 0,
+      "wrong_accept": 0
+    },
+    {
+      "seed": 1,
+      "kind": "linear",
+      "baseline_accept": 255,
+      "expanded_accept": 255,
+      "correct_family": 255,
+      "wrong_accept": 0
+    },
+    {
+      "seed": 1,
+      "kind": "quadratic",
+      "baseline_accept": 0,
+      "expanded_accept": 256,
+      "correct_family": 256,
+      "wrong_accept": 0
+    },
+    {
+      "seed": 1,
+      "kind": "cubic",
+      "baseline_accept": 0,
+      "expanded_accept": 253,
+      "correct_family": 199,
+      "wrong_accept": 54
+    },
+    {
+      "seed": 1,
+      "kind": "sine",
+      "baseline_accept": 0,
+      "expanded_accept": 254,
+      "correct_family": 249,
+      "wrong_accept": 5
+    },
+    {
+      "seed": 1,
+      "kind": "outside",
+      "baseline_accept": 0,
+      "expanded_accept": 0,
+      "correct_family": 0,
+      "wrong_accept": 0
+    },
+    {
+      "seed": 2,
+      "kind": "linear",
+      "baseline_accept": 254,
+      "expanded_accept": 254,
+      "correct_family": 254,
+      "wrong_accept": 0
+    },
+    {
+      "seed": 2,
+      "kind": "quadratic",
+      "baseline_accept": 0,
+      "expanded_accept": 254,
+      "correct_family": 254,
+      "wrong_accept": 0
+    },
+    {
+      "seed": 2,
+      "kind": "cubic",
+      "baseline_accept": 1,
+      "expanded_accept": 255,
+      "correct_family": 189,
+      "wrong_accept": 66
+    },
+    {
+      "seed": 2,
+      "kind": "sine",
+      "baseline_accept": 0,
+      "expanded_accept": 255,
+      "correct_family": 248,
+      "wrong_accept": 7
+    },
+    {
+      "seed": 2,
+      "kind": "outside",
+      "baseline_accept": 0,
+      "expanded_accept": 0,
+      "correct_family": 0,
+      "wrong_accept": 0
+    },
+    {
+      "seed": 3,
+      "kind": "linear",
+      "baseline_accept": 255,
+      "expanded_accept": 255,
+      "correct_family": 255,
+      "wrong_accept": 0
+    },
+    {
+      "seed": 3,
+      "kind": "quadratic",
+      "baseline_accept": 0,
+      "expanded_accept": 255,
+      "correct_family": 255,
+      "wrong_accept": 0
+    },
+    {
+      "seed": 3,
+      "kind": "cubic",
+      "baseline_accept": 0,
+      "expanded_accept": 254,
+      "correct_family": 199,
+      "wrong_accept": 55
+    },
+    {
+      "seed": 3,
+      "kind": "sine",
+      "baseline_accept": 0,
+      "expanded_accept": 254,
+      "correct_family": 240,
+      "wrong_accept": 14
+    },
+    {
+      "seed": 3,
+      "kind": "outside",
+      "baseline_accept": 0,
+      "expanded_accept": 0,
+      "correct_family": 0,
+      "wrong_accept": 0
+    },
+    {
+      "seed": 4,
+      "kind": "linear",
+      "baseline_accept": 254,
+      "expanded_accept": 254,
+      "correct_family": 254,
+      "wrong_accept": 0
+    },
+    {
+      "seed": 4,
+      "kind": "quadratic",
+      "baseline_accept": 0,
+      "expanded_accept": 254,
+      "correct_family": 254,
+      "wrong_accept": 0
+    },
+    {
+      "seed": 4,
+      "kind": "cubic",
+      "baseline_accept": 1,
+      "expanded_accept": 251,
+      "correct_family": 201,
+      "wrong_accept": 50
+    },
+    {
+      "seed": 4,
+      "kind": "sine",
+      "baseline_accept": 0,
+      "expanded_accept": 256,
+      "correct_family": 252,
+      "wrong_accept": 4
+    },
+    {
+      "seed": 4,
+      "kind": "outside",
+      "baseline_accept": 0,
+      "expanded_accept": 0,
+      "correct_family": 0,
+      "wrong_accept": 0
+    },
+    {
+      "seed": 5,
+      "kind": "linear",
+      "baseline_accept": 255,
+      "expanded_accept": 255,
+      "correct_family": 255,
+      "wrong_accept": 0
+    },
+    {
+      "seed": 5,
+      "kind": "quadratic",
+      "baseline_accept": 0,
+      "expanded_accept": 254,
+      "correct_family": 254,
+      "wrong_accept": 0
+    },
+    {
+      "seed": 5,
+      "kind": "cubic",
+      "baseline_accept": 3,
+      "expanded_accept": 254,
+      "correct_family": 203,
+      "wrong_accept": 51
+    },
+    {
+      "seed": 5,
+      "kind": "sine",
+      "baseline_accept": 0,
+      "expanded_accept": 254,
+      "correct_family": 246,
+      "wrong_accept": 8
+    },
+    {
+      "seed": 5,
+      "kind": "outside",
+      "baseline_accept": 0,
+      "expanded_accept": 0,
+      "correct_family": 0,
+      "wrong_accept": 0
+    },
+    {
+      "seed": 6,
+      "kind": "linear",
+      "baseline_accept": 254,
+      "expanded_accept": 254,
+      "correct_family": 254,
+      "wrong_accept": 0
+    },
+    {
+      "seed": 6,
+      "kind": "quadratic",
+      "baseline_accept": 0,
+      "expanded_accept": 256,
+      "correct_family": 256,
+      "wrong_accept": 0
+    },
+    {
+      "seed": 6,
+      "kind": "cubic",
+      "baseline_accept": 1,
+      "expanded_accept": 253,
+      "correct_family": 204,
+      "wrong_accept": 49
+    },
+    {
+      "seed": 6,
+      "kind": "sine",
+      "baseline_accept": 0,
+      "expanded_accept": 254,
+      "correct_family": 246,
+      "wrong_accept": 8
+    },
+    {
+      "seed": 6,
+      "kind": "outside",
+      "baseline_accept": 0,
+      "expanded_accept": 0,
+      "correct_family": 0,
+      "wrong_accept": 0
+    },
+    {
+      "seed": 7,
+      "kind": "linear",
+      "baseline_accept": 255,
+      "expanded_accept": 255,
+      "correct_family": 255,
+      "wrong_accept": 0
+    },
+    {
+      "seed": 7,
+      "kind": "quadratic",
+      "baseline_accept": 0,
+      "expanded_accept": 254,
+      "correct_family": 254,
+      "wrong_accept": 0
+    },
+    {
+      "seed": 7,
+      "kind": "cubic",
+      "baseline_accept": 1,
+      "expanded_accept": 255,
+      "correct_family": 193,
+      "wrong_accept": 62
+    },
+    {
+      "seed": 7,
+      "kind": "sine",
+      "baseline_accept": 0,
+      "expanded_accept": 254,
+      "correct_family": 251,
+      "wrong_accept": 3
+    },
+    {
+      "seed": 7,
+      "kind": "outside",
+      "baseline_accept": 0,
+      "expanded_accept": 0,
+      "correct_family": 0,
+      "wrong_accept": 0
+    }
+  ],
+  "cases_per_row": 256,
+  "noise_sd": 0.1,
+  "gate_mse": 0.016,
+  "selection_penalty": 0.002
+}
