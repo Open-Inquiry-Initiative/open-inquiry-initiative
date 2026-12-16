@@ -1,0 +1,53 @@
+{
+  "selection": {
+    "coordinate_x": 0,
+    "L1": 0,
+    "L2": 32,
+    "Linf": 0,
+    "L4": 0,
+    "absolute_position": 0
+  },
+  "tests": {
+    "unseen": {
+      "mean_relative_error": 0.000798708431095717,
+      "max_relative_error": 0.0023990259958103226,
+      "rejected": 0
+    },
+    "rotation": {
+      "mean_relative_error": 0.0007987084310957181,
+      "max_relative_error": 0.0023990259958104085,
+      "rejected": 0
+    },
+    "translation": {
+      "mean_relative_error": 0.0007987084310957134,
+      "max_relative_error": 0.002399025995827859,
+      "rejected": 0
+    },
+    "scale": {
+      "mean_relative_error": 0.0007987084310957171,
+      "max_relative_error": 0.002399025995810105,
+      "rejected": 0
+    },
+    "permutation": {
+      "mean_relative_error": 0.0007987084310957166,
+      "max_relative_error": 0.0023990259958104644,
+      "rejected": 0
+    },
+    "4D": {
+      "mean_relative_error": 0.000798708431095717,
+      "max_relative_error": 0.002399025995810334,
+      "rejected": 0
+    },
+    "32D": {
+      "mean_relative_error": 0.0007987084310957168,
+      "max_relative_error": 0.0023990259958102935,
+      "rejected": 0
+    },
+    "L1_target": {
+      "mean_relative_error": 0.326037640096703,
+      "max_relative_error": 0.4240186361957976,
+      "rejected": 32682
+    }
+  },
+  "cpu_seconds": 0.13893860400000002
+}
