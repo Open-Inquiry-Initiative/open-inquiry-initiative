@@ -29,6 +29,8 @@ Across the 25 synthetic scheduling instances, OCS scored better than the include
 
 ## Research directions
 
+- **[Project CONVERGENCE — OII-CON-EXT-001](research/OII-CON-EXT-001/README.md)** — portable human-directed research orchestration; early public charter, Notion prototype and independent validation pending.
+
 - **[OII-PECE-001 — Persistent Experiential Computing Environment](research/OII-PECE-001/README.md)** — proposed synthetic cognitive and experiential convergence architecture; qualification and integration pending.
 
 - **[OII-AKR-001 — Ancient Knowledge Reexamination](research/OII-AKR-001/README.md)** — public research charter; first branch OII-HERM-001 examines Hermetic literature, followed by cross-cultural historical texts. Preliminary hypotheses only; corpus acquisition, controls and validation pending.
