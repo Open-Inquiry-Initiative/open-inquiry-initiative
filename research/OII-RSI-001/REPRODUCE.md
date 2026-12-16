@@ -1,0 +1,3 @@
+# Reproduction
+Python 3 and NumPy required (RSI-004 uses standard library only). Run each evidence/*.py separately. GEO-004 original writes to /mnt/data/rsi_geo004_results.json; run in a disposable environment or redirect that path in a working copy to avoid overwriting historical evidence. GEO-003 prints JSON. Compare JSON excluding cpu_seconds. GEO-001/002 print numeric summaries; RSI-004 prints JSON. Preserve original evidence unchanged.
+Same-environment replay on 2026-12-16: all five scripts exited successfully; GEO-003 and GEO-004 non-timing JSON matched exactly. Independent host, pinned dependency environment and resource accounting remain pending. Original RSI-003 artifacts unavailable. No new scientific checkpoint executed.
