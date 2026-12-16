@@ -1,0 +1,7 @@
+# OII-RSI-001 — Emergent Recursive Self-Improvement
+Documentation checkpoint DOC-001, 2026-12-16. GEO-005 held pending evidence review.
+Research question: can human–AI collectives improve their discovery and verification methods under comparable resource constraints? R0: more resources; R1: knowledge reuse; R2: improvement of discovery methodology. R2 and autonomous RSI are not established.
+Origin: speculative discussion of cyber incidents and quantum computing; no attribution or connection established. Quantum computing is not a prerequisite. Prior literature figures (110-day task-horizon doubling, 1.9x R&D progress, eight-month historical efficiency doubling) are historical conversation claims pending source revalidation, not qualified inputs. The illustrative exponential model H(t)=H0*2^(t/110) is conditional, not a forecast.
+Design: fixed individual, independent workers, shared memory, verified shared memory, human–AI collaboration. Human–AI comparison remains unexecuted. CPU-first synthetic tests, no external access, replication or unrestricted self-modification.
+See [checkpoint ledger](CHECKPOINTS.md), [reproduction](REPRODUCE.md), [evidence](evidence/).
+Potential Reality OS application: compare explicit meshes, parametric surfaces and adaptive representations for fidelity, storage and compute cost. Geometry-to-compression-to-discovery feedback is a hypothesis, not a result.
