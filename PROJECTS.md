@@ -29,6 +29,8 @@ Across the 25 synthetic scheduling instances, OCS scored better than the include
 
 ## Research directions
 
+- **[OII-OSI-001 — Operating System for Intelligence](OII-OSI-001.md)** — foundational local-first intelligence orchestration architecture; authorized research, implementation and independent qualification pending.
+
 - **[Project CONVERGENCE — OII-CON-EXT-001](research/OII-CON-EXT-001/README.md)** — portable human-directed research orchestration; early public charter, Notion prototype and independent validation pending.
 
 - **[OII-PECE-001 — Persistent Experiential Computing Environment](research/OII-PECE-001/README.md)** — proposed synthetic cognitive and experiential convergence architecture; qualification and integration pending.
