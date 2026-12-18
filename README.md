@@ -10,6 +10,8 @@ Read our [institutional manifesto](MANIFESTO.md).
 
 ## Start here
 
+- [Operating System for Intelligence (OII-OSI-001)](OII-OSI-001.md) — proposed foundational architecture for human-directed local-first orchestration.
+
 - [Public accessibility and reproducible research standard (OII-PAR-001)](OII-PAR-001.md) — how anyone can understand, experience, reproduce, contribute to or extend our research.
 
 - [Public project map](PROJECTS.md) for the projects and research directions in this preview.
