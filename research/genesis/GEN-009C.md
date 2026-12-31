@@ -1,0 +1,7 @@
+# GEN-009C — Adaptive block persistence
+Executed Python hosted container. 65536-byte baseline random.Random(42).randbytes; 64 contiguous 1024-byte blocks, not spatial 32x32 tiles. random.Random(43) edits sampled uniformly or contiguous prefix; XOR nonzero random byte. Per block choose smallest of raw sparse >HB patch, zlib patch, raw snapshot, zlib snapshot, zlib XOR mask; unchanged uses empty payload. Each record has >BH mode/length header. Add conceptual 6-byte seed/dimension descriptor. Exact reconstruction asserted for all 12 cases.
+Density: 0,1,10,25,50,100 percent.
+Uniform bytes: 198,2163,18411,34573,50205,65734.
+Clustered bytes: 198,900,6789,16582,32966,65734.
+Raw baseline 65536. All 768 block restorations passed. Full density chooses raw for all blocks. No global snapshot fallback yet. Decoder, interpreter, version metadata, checksums and energy excluded from size; RAM reserve unmeasured. Single seed pair, synthetic workload, no independent replication or production integration.
+Reproduction: generate baseline as above, for each density k=round(65536*density), select indices via r.sample(range(65536),k) or range(k), XOR r.randrange(1,256). For each block enumerate changed bytes, pack index/value >HB, compare candidate lengths with zlib.compress default level. Decode chosen record and assert full equality.
