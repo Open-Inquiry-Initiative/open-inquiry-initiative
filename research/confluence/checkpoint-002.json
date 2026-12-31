@@ -1,0 +1,15 @@
+{
+  "trials": 20,
+  "checks": {
+    "dialogue_complete": 20,
+    "failure_isolation": 20,
+    "context_duplicate_rejected": 20,
+    "priority_delivery": 20,
+    "durable_reopen": 20,
+    "interrupted_job_detected": 20,
+    "denial_recorded": 20
+  },
+  "elapsed_seconds": 0.8259318629999939,
+  "python_traced_peak_bytes": 39664,
+  "limitations": "Mock workers; graceful database reopen; no process kill, real authorization, voice, network or independent replication. Source available as local attachment; remote source synchronization pending."
+}
