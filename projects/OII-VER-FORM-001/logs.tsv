@@ -1,0 +1,13 @@
+log	last line
+record/check-gln/Results-challenge-export/log	2026-12-28T19:19:20Z Results-challenge-export exit=0
+record/check-gln/Results-comparator-collect-attempt1/log	2026-12-29T18:30:55Z Results-comparator-collect exit=143
+record/check-gln/Results-comparator-collect/log	2026-12-30T13:01:48Z Results-comparator-collect exit=0
+record/check-gln/Results-comparator/log	Running Lean default kernel on solution
+record/check-gln/Results-con-leche-compare/log	2026-12-28T19:29:18Z Results-con-leche-compare exit=0
+record/check-gln/Results-con-leche-v4.37/log	2026-12-28T19:29:09Z Results-con-leche-v4.37 exit=0
+record/check-gln/Results-con-leche/log	2026-12-28T19:29:24Z Results-con-leche exit=2
+record/check-gln/Results-con-ron-compare/log	2026-12-28T19:29:09Z Results-con-ron-compare exit=2
+record/check-gln/Results-con-ron-v4.37/log	2026-12-28T19:29:10Z Results-con-ron-v4.37 exit=2
+record/check-gln/Results-con-ron/log	2026-12-28T19:26:40Z Results-con-ron exit=2
+record/check-gln/Results-lean-paranoid/log	2026-12-29T15:27:26Z Results-lean-paranoid exit=0
+record/check-gln/Results-nanoda/log	2026-12-28T21:01:27Z Results-nanoda exit=0
