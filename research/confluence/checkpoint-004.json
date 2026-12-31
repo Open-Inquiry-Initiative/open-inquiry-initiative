@@ -1,0 +1,14 @@
+{
+  "trials": 20,
+  "checks": {
+    "command_reply": 20,
+    "replay_rejected": 20,
+    "stale_rejected": 20,
+    "second_command": 20,
+    "reconnect_context": 20,
+    "priority_order": 20,
+    "clean_exit": 20
+  },
+  "elapsed_seconds": 1.9067580950000433,
+  "limitations": "Loopback only; trusted Python pickle transport; fixture key; invalid authentication not tested; state in memory; sequential clients; no live AI or physical cross-device test."
+}
