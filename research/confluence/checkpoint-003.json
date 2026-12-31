@@ -1,0 +1,16 @@
+{
+  "trials": 20,
+  "checks": {
+    "forced_termination": 20,
+    "checkpoint_preserved": 20,
+    "recovery_idempotent": 20,
+    "independent_worker": 20,
+    "reply_delivery": 20,
+    "valid_mac": 20,
+    "tamper_rejected": 20,
+    "replay_rejected": 20,
+    "integrity": 20
+  },
+  "elapsed_seconds": 0.6445269150000286,
+  "limitations": "Local synthetic workers; fixture HMAC key; no live AI, voice, network, independent replication; restart replays idempotent writes rather than resuming arbitrary computation. Bidirectional command transport not tested. Source sync pending."
+}
