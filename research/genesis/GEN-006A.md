@@ -1,0 +1,2 @@
+# GEN-006A — DEFLATE baseline
+Python zlib level 9, hosted container, Rule 30 periodic centered seed, rows packed MSB-first. Results (width, raw bytes, compressed bytes, exact decompression): (32,128,139,true), (64,512,463,true), (128,2048,1594,true), (256,8192,5773,true). Reproduce with zlib.compress(packed,9) and zlib.decompress; packing groups of eight bits MSB-first. No independent replication or full decoder accounting. Host MemAvailable snapshot 4820656 kB; total and cgroup limit not measured, reserve not qualified. No energy measurement.
