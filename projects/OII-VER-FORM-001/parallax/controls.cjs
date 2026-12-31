@@ -1,0 +1,21 @@
+const fs=require('fs'),assert=require('node:assert/strict')
+const read=f=>fs.readFileSync(f,'utf8')
+const lines=read('challenge_Challenge.lean').split('\n')
+const names=JSON.parse(read('challenge_comparator.json')).theorem_names
+assert.equal(names.length,3858)
+for(const n of ['AutomorphicRepresentationsGL.instFactCharCusp','WeilDeligneTheory.Pt.instNumberFieldSubtypeQbMemFldK','WeilDeligneTheory.exists_over','WeilDeligneTheory.isIrr_triv'])assert(names.includes(n))
+for(const [i,t] of [[925,'Classical.epsilon'],[981,'m < n'],[7982,'CorrespondenceIsUnique'],[8321,'LocalFieldModel'],[22785,'CorrespondenceIsUnique'],[17830,'hasProd'],[17911,"∏'"],[17942,'cofinite']])assert(lines[i-1].includes(t),i+' '+t)
+const coverage=s=>/AbcConjecture|ZilberPink/i.test(s)
+for(const f of ['All.lean','challenge_Challenge.lean','challenge_comparator.json'])assert(!coverage(read(f)))
+assert(coverage('Results.ZilberPink'));assert(coverage('AbcConjecture.abc'));assert(!coverage('Results.renamed'))
+assert(read('Genus-Statement.lean').includes('InL (-D) z'))
+assert(read('Genus-Main.lean').includes('(hZ : ZeroCountLeDegreeOnZeros)'))
+assert(read('restricted.lean').includes('0 < D V →'))
+// Additive order model. A zero at the first place and pole at the second.
+const ok=(orders,D,restricted)=>D.every((d,i)=>(restricted&&d===0)||orders[i]>=d)
+assert(!ok([1,-1],[1,0],false));assert(ok([1,-1],[1,0],true))
+assert(!ok([1,-1],[2,0],true));assert(ok([1,0],[1,0],false))
+// Exact small integer product. Same tail, changed or zero exceptional factor.
+const prod=a=>a.reduce((x,y)=>x*y,1)
+assert.equal(prod([2,3,1,1]),6);assert.equal(prod([0,3,1,1]),0);assert.notEqual(prod([5,3,1,1]),6)
+console.log('PASS: source anchors, literal coverage, restricted orders, exceptional factors')
